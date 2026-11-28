@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-11-28T07:45:08.141457+00:00",
+  "checked_at": "2026-11-28T16:53:19.253304+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 10399,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.004327339167227618,
+  "configured_pair_attempt_coverage": 0.004423502259832676,
   "configured_pair_success_coverage": 0.0,
   "configured_pairs": 20798,
-  "cursor": 480,
+  "cursor": 492,
   "failed_or_skipped_pairs_to_retry": [
-    "AEXA|chicago_building_permits",
-    "AEXA|nyc_dob_permits",
-    "AEYE|chicago_building_permits",
-    "AEYE|nyc_dob_permits",
-    "AFB|chicago_building_permits",
-    "AFB|nyc_dob_permits",
-    "AFCG|chicago_building_permits",
-    "AFCG|nyc_dob_permits",
-    "AFG|chicago_building_permits",
-    "AFG|nyc_dob_permits",
-    "AFGB|chicago_building_permits",
-    "AFGB|nyc_dob_permits"
+    "AFGC|chicago_building_permits",
+    "AFGC|nyc_dob_permits",
+    "AFGD|chicago_building_permits",
+    "AFGD|nyc_dob_permits",
+    "AFGE|chicago_building_permits",
+    "AFGE|nyc_dob_permits",
+    "AFJK|chicago_building_permits",
+    "AFJK|nyc_dob_permits",
+    "AFJKR|chicago_building_permits",
+    "AFJKR|nyc_dob_permits",
+    "AFJKU|chicago_building_permits",
+    "AFJKU|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -111,6 +111,8 @@
     "AESPR|nyc_dob_permits": "2026-11-27T23:45:19.503501+00:00",
     "AEXA|chicago_building_permits": "2026-11-28T07:45:08.141457+00:00",
     "AEXA|nyc_dob_permits": "2026-11-28T07:45:08.141457+00:00",
+    "AFGC|chicago_building_permits": "2026-11-28T16:53:19.253304+00:00",
+    "AFGC|nyc_dob_permits": "2026-11-28T16:53:19.253304+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -120,7 +122,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "American Exceptionalism Acquisition Corp. A",
+      "company": "AMERICAN FINANCIAL GROUP INC",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -128,11 +130,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AEXA",
+      "symbol": "AFGC",
       "trade_eligible": false
     },
     {
-      "company": "American Exceptionalism Acquisition Corp. A",
+      "company": "AMERICAN FINANCIAL GROUP INC",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -140,67 +142,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AEXA",
+      "symbol": "AFGC",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AEYE",
+      "symbol": "AFGD",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AEYE",
+      "symbol": "AFGD",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AFB",
+      "symbol": "AFGE",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AFB",
+      "symbol": "AFGE",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AFCG",
+      "symbol": "AFJK",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AFCG",
+      "symbol": "AFJK",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AFG",
+      "symbol": "AFJKR",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AFG",
+      "symbol": "AFJKR",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AFGB",
+      "symbol": "AFJKU",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AFGB",
+      "symbol": "AFJKU",
       "trade_eligible": false
     }
   ],
@@ -208,5 +210,5 @@
   "successful_pairs_ever": 0,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 90
+  "unique_pairs_attempted": 92
 }
