@@ -106,37 +106,14 @@
         "status": "PARTIAL_NAME_SEARCH"
       }
     },
-    "checked_at": "2026-11-28T10:49:14.694109+00:00",
+    "checked_at": "2026-11-28T18:31:43.724446+00:00",
     "marketwide_all_categories_verified": false,
     "note": "No connector provides complete real-time coverage of every company or every event."
   },
-  "checked_at": "2026-11-28T10:49:14.691362+00:00",
-  "events": [
-    {
-      "candidate_categories": [],
-      "event_confirmed": false,
-      "form": null,
-      "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-480531",
-      "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D/A - KM&T Investment Holdings, LLC (0001947799) (Filed by)",
-      "trade_eligible": false,
-      "updated": "2026-11-27T21:58:24-05:00"
-    },
-    {
-      "candidate_categories": [],
-      "event_confirmed": false,
-      "form": null,
-      "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-480531",
-      "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D/A - COMPASS MINERALS INTERNATIONAL INC (0001227654) (Subject)",
-      "trade_eligible": false,
-      "updated": "2026-11-27T21:58:24-05:00"
-    }
-  ],
+  "checked_at": "2026-11-28T18:31:43.722563+00:00",
+  "events": [],
   "feed_entries": 100,
-  "new_filings": 2,
+  "new_filings": 0,
   "seen_ids": [
     "urn:tag:sec.gov,2008:accession-number=0001193125-26-480531",
     "urn:tag:sec.gov,2008:accession-number=0001214659-26-014836",
