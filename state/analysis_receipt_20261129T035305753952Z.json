@@ -1,0 +1,38 @@
+{
+  "run_id": "20261129T035305753952Z",
+  "parent_run_id": "20261128T225441112545Z",
+  "attempted": 150,
+  "research_rows_appended": 146,
+  "primary_xbrl_retrieved": 84,
+  "funds_deferred_no_primary": 62,
+  "failed": 4,
+  "errors": [
+    {
+      "symbol": "MCI",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "symbol": "MDRN",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "symbol": "MFM",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "symbol": "MGF",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "analysis_rows_before": 7057,
+  "analysis_rows_after": 7207,
+  "refresh_interval_days": 30,
+  "queue_policy": "new_issuers_first_then_stale_company_records; append_only",
+  "completed_equity_valuations": 0,
+  "verified_positive_catalysts": 0,
+  "coverage_denominator": 13332,
+  "run_primary_xbrl_fraction_of_universe_pct": 0.6301,
+  "status": "PARTIAL_ANALYSIS",
+  "sqlite_integrity": "ok",
+  "db_sha256": "0d7dff182253fb5cfa7fd37b4d2cf575907a8fbe25771dac3c9240cc68eec9e3"
+}
