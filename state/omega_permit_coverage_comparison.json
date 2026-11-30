@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T02:14:41.230233+00:00",
+  "checked_at": "2026-11-30T11:53:12.582378+00:00",
   "sources": {
     "chicago_building_permits": {
       "provider_rows": 854069,
@@ -12,8 +12,8 @@
     },
     "nyc_dob_permits": {
       "provider_rows": 3991584,
-      "ingested_unique_lower_bound": 805,
-      "observed_fraction_lower_bound": 0.00020167,
+      "ingested_unique_lower_bound": 820,
+      "observed_fraction_lower_bound": 0.00020543,
       "provider_count_verified": true,
       "unique_count_is_exact": false,
       "historical_completeness_verified": false,
