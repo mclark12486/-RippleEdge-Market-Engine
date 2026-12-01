@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-01T04:14:34.275642+00:00",
+  "checked_at": "2026-12-01T23:11:51.782916+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 10357,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.0051173119629236265,
+  "configured_pair_attempt_coverage": 0.005213865018827846,
   "configured_pair_success_coverage": 0.0,
   "configured_pairs": 20714,
-  "cursor": 576,
+  "cursor": 588,
   "failed_or_skipped_pairs_to_retry": [
-    "AGNCZ|chicago_building_permits",
-    "AGNCZ|nyc_dob_permits",
-    "AGNPF|chicago_building_permits",
-    "AGNPF|nyc_dob_permits",
-    "AGNT|chicago_building_permits",
-    "AGNT|nyc_dob_permits",
-    "AGO|chicago_building_permits",
-    "AGO|nyc_dob_permits",
-    "AGPU|chicago_building_permits",
-    "AGPU|nyc_dob_permits",
-    "AGQ|chicago_building_permits",
-    "AGQ|nyc_dob_permits"
+    "AGQPF|chicago_building_permits",
+    "AGQPF|nyc_dob_permits",
+    "AGRO|chicago_building_permits",
+    "AGRO|nyc_dob_permits",
+    "AGRZ|chicago_building_permits",
+    "AGRZ|nyc_dob_permits",
+    "AGTX|chicago_building_permits",
+    "AGTX|nyc_dob_permits",
+    "AGX|chicago_building_permits",
+    "AGX|nyc_dob_permits",
+    "AGXPF|chicago_building_permits",
+    "AGXPF|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -127,6 +127,8 @@
     "AGMH|nyc_dob_permits": "2026-11-30T13:33:21.414779+00:00",
     "AGNCZ|chicago_building_permits": "2026-12-01T04:14:34.275642+00:00",
     "AGNCZ|nyc_dob_permits": "2026-12-01T04:14:34.275642+00:00",
+    "AGQPF|chicago_building_permits": "2026-12-01T23:11:51.782916+00:00",
+    "AGQPF|nyc_dob_permits": "2026-12-01T23:11:51.782916+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -136,7 +138,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "AGNC Investment Corp.",
+      "company": "ALGONQUIN POWER & UTILITIES CORP.",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -144,11 +146,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AGNCZ",
+      "symbol": "AGQPF",
       "trade_eligible": false
     },
     {
-      "company": "AGNC Investment Corp.",
+      "company": "ALGONQUIN POWER & UTILITIES CORP.",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -156,67 +158,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AGNCZ",
+      "symbol": "AGQPF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AGNPF",
+      "symbol": "AGRO",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AGNPF",
+      "symbol": "AGRO",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AGNT",
+      "symbol": "AGRZ",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AGNT",
+      "symbol": "AGRZ",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AGO",
+      "symbol": "AGTX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AGO",
+      "symbol": "AGTX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AGPU",
+      "symbol": "AGX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AGPU",
+      "symbol": "AGX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AGQ",
+      "symbol": "AGXPF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AGQ",
+      "symbol": "AGXPF",
       "trade_eligible": false
     }
   ],
@@ -224,5 +226,5 @@
   "successful_pairs_ever": 0,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 106
+  "unique_pairs_attempted": 108
 }
