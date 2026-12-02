@@ -8,11 +8,11 @@
     "execution": "SIMULATED_CLOSE_ONLY_NOT_LIVE",
     "paper_orders": [],
     "risk": "HOLD_OR_RESEARCH",
-    "session": "2026-11-30",
-    "sha256": "f6863a52f7ab936eedce3765d823496ecdebf804bae055806cc299e95e85e70a"
+    "session": "2026-12-02",
+    "sha256": "8c720fe3fbb4edfeaf919d0404a03fe92d712db067bf391e8fbaf20bf775164d"
   },
   "limitation": "No verified alpha, no intraday execution, no brokerage access",
   "positions": {},
-  "session": "2026-11-30",
+  "session": "2026-12-02",
   "status": "SHADOW_CASH_ONLY"
 }
