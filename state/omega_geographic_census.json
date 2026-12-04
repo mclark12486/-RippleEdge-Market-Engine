@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-03T19:59:58.194502+00:00",
+  "checked_at": "2026-12-04T10:16:27.662217+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 10347,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.005412196772011211,
+  "configured_pair_attempt_coverage": 0.005508843142939983,
   "configured_pair_success_coverage": 0.0,
   "configured_pairs": 20694,
-  "cursor": 612,
+  "cursor": 624,
   "failed_or_skipped_pairs_to_retry": [
-    "AHG|chicago_building_permits",
-    "AHG|nyc_dob_permits",
-    "AHII|chicago_building_permits",
-    "AHII|nyc_dob_permits",
-    "AHJK|chicago_building_permits",
-    "AHJK|nyc_dob_permits",
-    "AHL-PD|chicago_building_permits",
-    "AHL-PD|nyc_dob_permits",
-    "AHL-PE|chicago_building_permits",
-    "AHL-PE|nyc_dob_permits",
-    "AHL-PF|chicago_building_permits",
-    "AHL-PF|nyc_dob_permits"
+    "AHMA|chicago_building_permits",
+    "AHMA|nyc_dob_permits",
+    "AHNRF|chicago_building_permits",
+    "AHNRF|nyc_dob_permits",
+    "AHR|chicago_building_permits",
+    "AHR|nyc_dob_permits",
+    "AHRO|chicago_building_permits",
+    "AHRO|nyc_dob_permits",
+    "AHRT|chicago_building_permits",
+    "AHRT|nyc_dob_permits",
+    "AHRT-PA|chicago_building_permits",
+    "AHRT-PA|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -133,6 +133,8 @@
     "AGXXF|nyc_dob_permits": "2026-12-02T18:31:48.562670+00:00",
     "AHG|chicago_building_permits": "2026-12-03T19:59:58.194502+00:00",
     "AHG|nyc_dob_permits": "2026-12-03T19:59:58.194502+00:00",
+    "AHMA|chicago_building_permits": "2026-12-04T10:16:27.662217+00:00",
+    "AHMA|nyc_dob_permits": "2026-12-04T10:16:27.662217+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -142,7 +144,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "Akso Health Group",
+      "company": "AMBITIONS ENTERPRISE MANAGEMENT CO. L.L.C",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -150,11 +152,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AHG",
+      "symbol": "AHMA",
       "trade_eligible": false
     },
     {
-      "company": "Akso Health Group",
+      "company": "AMBITIONS ENTERPRISE MANAGEMENT CO. L.L.C",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -162,67 +164,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AHG",
+      "symbol": "AHMA",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AHII",
+      "symbol": "AHNRF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AHII",
+      "symbol": "AHNRF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AHJK",
+      "symbol": "AHR",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AHJK",
+      "symbol": "AHR",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AHL-PD",
+      "symbol": "AHRO",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AHL-PD",
+      "symbol": "AHRO",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AHL-PE",
+      "symbol": "AHRT",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AHL-PE",
+      "symbol": "AHRT",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AHL-PF",
+      "symbol": "AHRT-PA",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AHL-PF",
+      "symbol": "AHRT-PA",
       "trade_eligible": false
     }
   ],
@@ -230,5 +232,5 @@
   "successful_pairs_ever": 0,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 112
+  "unique_pairs_attempted": 114
 }
