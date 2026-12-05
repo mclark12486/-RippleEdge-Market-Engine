@@ -1,0 +1,38 @@
+{
+  "run_id": "20261205T222612490842Z",
+  "parent_run_id": "20261205T143733421961Z",
+  "attempted": 150,
+  "research_rows_appended": 146,
+  "primary_xbrl_retrieved": 58,
+  "funds_deferred_no_primary": 88,
+  "failed": 4,
+  "errors": [
+    {
+      "symbol": "PSF",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "symbol": "PTA",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "symbol": "PVL",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "symbol": "PYT",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "analysis_rows_before": 9007,
+  "analysis_rows_after": 9157,
+  "refresh_interval_days": 30,
+  "queue_policy": "new_issuers_first_then_stale_company_records; append_only",
+  "completed_equity_valuations": 0,
+  "verified_positive_catalysts": 0,
+  "coverage_denominator": 13332,
+  "run_primary_xbrl_fraction_of_universe_pct": 0.435,
+  "status": "PARTIAL_ANALYSIS",
+  "sqlite_integrity": "ok",
+  "db_sha256": "05c121feea818f037ab16d2be44ee8e0aca065ed83550a88ac1a1dcdbd688d0a"
+}
