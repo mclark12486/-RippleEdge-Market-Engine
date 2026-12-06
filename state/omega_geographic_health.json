@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T08:50:40.485335+00:00",
+  "checked_at": "2026-12-06T17:50:58.556920+00:00",
   "sources": {
     "chicago_building_permits": {
       "status": "API_READ_OK",
@@ -7,8 +7,8 @@
       "company_search_verified": false
     },
     "nyc_dob_permits": {
-      "status": "API_READ_OK",
-      "sample_rows": 1,
+      "status": "API_READ_FAILED",
+      "error": "HTTPError:HTTP Error 503: Service Unavailable",
       "company_search_verified": false
     }
   }

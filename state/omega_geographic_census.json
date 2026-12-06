@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-06T08:51:24.165258+00:00",
+  "checked_at": "2026-12-06T17:51:22.536641+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 10340,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.00609284332688588,
+  "configured_pair_attempt_coverage": 0.006189555125725338,
   "configured_pair_success_coverage": 0.0,
   "configured_pairs": 20680,
-  "cursor": 696,
+  "cursor": 708,
   "failed_or_skipped_pairs_to_retry": [
-    "AILIN|chicago_building_permits",
-    "AILIN|nyc_dob_permits",
-    "AILIO|chicago_building_permits",
-    "AILIO|nyc_dob_permits",
-    "AILIP|chicago_building_permits",
-    "AILIP|nyc_dob_permits",
-    "AILLI|chicago_building_permits",
-    "AILLI|nyc_dob_permits",
-    "AILLM|chicago_building_permits",
-    "AILLM|nyc_dob_permits",
-    "AILLN|chicago_building_permits",
-    "AILLN|nyc_dob_permits"
+    "AILLO|chicago_building_permits",
+    "AILLO|nyc_dob_permits",
+    "AILLP|chicago_building_permits",
+    "AILLP|nyc_dob_permits",
+    "AIM|chicago_building_permits",
+    "AIM|nyc_dob_permits",
+    "AIMD|chicago_building_permits",
+    "AIMD|nyc_dob_permits",
+    "AIMDW|chicago_building_permits",
+    "AIMDW|nyc_dob_permits",
+    "AIN|chicago_building_permits",
+    "AIN|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -147,6 +147,8 @@
     "AIIOW|nyc_dob_permits": "2026-12-06T00:58:09.172350+00:00",
     "AILIN|chicago_building_permits": "2026-12-06T08:51:24.165258+00:00",
     "AILIN|nyc_dob_permits": "2026-12-06T08:51:24.165258+00:00",
+    "AILLO|chicago_building_permits": "2026-12-06T17:51:22.536641+00:00",
+    "AILLO|nyc_dob_permits": "2026-12-06T17:51:22.536641+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -160,11 +162,11 @@
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
-        "error": "TimeoutError:The read operation timed out",
+        "error": "HTTPError:HTTP Error 503: Service Unavailable",
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AILIN",
+      "symbol": "AILLO",
       "trade_eligible": false
     },
     {
@@ -176,67 +178,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AILIN",
+      "symbol": "AILLO",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AILIO",
+      "symbol": "AILLP",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AILIO",
+      "symbol": "AILLP",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AILIP",
+      "symbol": "AIM",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AILIP",
+      "symbol": "AIM",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AILLI",
+      "symbol": "AIMD",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AILLI",
+      "symbol": "AIMD",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AILLM",
+      "symbol": "AIMDW",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AILLM",
+      "symbol": "AIMDW",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AILLN",
+      "symbol": "AIN",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AILLN",
+      "symbol": "AIN",
       "trade_eligible": false
     }
   ],
@@ -244,5 +246,5 @@
   "successful_pairs_ever": 0,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 126
+  "unique_pairs_attempted": 128
 }
