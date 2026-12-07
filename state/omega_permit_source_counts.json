@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-06T17:57:19.638446+00:00",
+  "checked_at": "2026-12-07T00:20:13.275545+00:00",
   "sources": {
     "chicago_building_permits": {
-      "status": "COUNT_OK",
-      "reported_rows": 854676,
-      "snapshot_consistent": false,
+      "status": "COUNT_FAILED",
+      "error": "HTTPError:HTTP Error 503: Service Unavailable",
       "historical_completeness_verified": false
     },
     "nyc_dob_permits": {
-      "status": "COUNT_FAILED",
-      "error": "TimeoutError:The read operation timed out",
+      "status": "COUNT_OK",
+      "reported_rows": 3991653,
+      "snapshot_consistent": false,
       "historical_completeness_verified": false
     }
   },
