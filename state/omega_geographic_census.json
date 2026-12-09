@@ -1,17 +1,15 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-08T20:23:54.248324+00:00",
+  "checked_at": "2026-12-09T05:04:43.627864+00:00",
   "company_relationships_verified": 0,
-  "configured_companies": 10340,
+  "configured_companies": 10337,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.006673114119922631,
+  "configured_pair_attempt_coverage": 0.0067717906549288965,
   "configured_pair_success_coverage": 0.0,
-  "configured_pairs": 20680,
-  "cursor": 768,
+  "configured_pairs": 20674,
+  "cursor": 780,
   "failed_or_skipped_pairs_to_retry": [
-    "AIXI|chicago_building_permits",
-    "AIXI|nyc_dob_permits",
     "AIZ|chicago_building_permits",
     "AIZ|nyc_dob_permits",
     "AIZN|chicago_building_permits",
@@ -21,7 +19,9 @@
     "AKA|chicago_building_permits",
     "AKA|nyc_dob_permits",
     "AKAM|chicago_building_permits",
-    "AKAM|nyc_dob_permits"
+    "AKAM|nyc_dob_permits",
+    "AKAN|chicago_building_permits",
+    "AKAN|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -159,6 +159,8 @@
     "AISPW|nyc_dob_permits": "2026-12-08T07:43:44.382621+00:00",
     "AIXI|chicago_building_permits": "2026-12-08T20:23:54.248324+00:00",
     "AIXI|nyc_dob_permits": "2026-12-08T20:23:54.248324+00:00",
+    "AIZ|chicago_building_permits": "2026-12-09T05:04:43.627864+00:00",
+    "AIZ|nyc_dob_permits": "2026-12-09T05:04:43.627864+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -168,19 +170,19 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "Xiao-I Corp",
+      "company": "ASSURANT, INC.",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
-        "error": "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>",
+        "error": "TimeoutError:The read operation timed out",
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AIXI",
+      "symbol": "AIZ",
       "trade_eligible": false
     },
     {
-      "company": "Xiao-I Corp",
+      "company": "ASSURANT, INC.",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -188,18 +190,6 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AIXI",
-      "trade_eligible": false
-    },
-    {
-      "jurisdiction": "chicago_building_permits",
-      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AIZ",
-      "trade_eligible": false
-    },
-    {
-      "jurisdiction": "nyc_dob_permits",
-      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
       "symbol": "AIZ",
       "trade_eligible": false
     },
@@ -249,6 +239,18 @@
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
       "symbol": "AKAM",
+      "trade_eligible": false
+    },
+    {
+      "jurisdiction": "chicago_building_permits",
+      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
+      "symbol": "AKAN",
+      "trade_eligible": false
+    },
+    {
+      "jurisdiction": "nyc_dob_permits",
+      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
+      "symbol": "AKAN",
       "trade_eligible": false
     }
   ],
@@ -256,5 +258,5 @@
   "successful_pairs_ever": 0,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 138
+  "unique_pairs_attempted": 140
 }
