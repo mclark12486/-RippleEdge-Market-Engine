@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-08T20:37:34.823757+00:00",
+  "checked_at": "2026-12-09T05:09:10.432705+00:00",
   "sources": {
     "chicago_building_permits": {
-      "provider_rows": 854811,
+      "provider_rows": null,
       "ingested_unique_lower_bound": 745,
-      "observed_fraction_lower_bound": 0.00087154,
-      "provider_count_verified": true,
+      "observed_fraction_lower_bound": null,
+      "provider_count_verified": false,
       "unique_count_is_exact": false,
       "historical_completeness_verified": false,
       "reason": "Sliding dedup window and changing provider data prevent exact full-history proof"
