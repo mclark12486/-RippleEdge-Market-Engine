@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-09T05:09:10.432705+00:00",
+  "checked_at": "2026-12-09T19:02:45.302219+00:00",
   "sources": {
     "chicago_building_permits": {
-      "provider_rows": null,
+      "provider_rows": 854912,
       "ingested_unique_lower_bound": 745,
-      "observed_fraction_lower_bound": null,
-      "provider_count_verified": false,
+      "observed_fraction_lower_bound": 0.00087143,
+      "provider_count_verified": true,
       "unique_count_is_exact": false,
       "historical_completeness_verified": false,
       "reason": "Sliding dedup window and changing provider data prevent exact full-history proof"
     },
     "nyc_dob_permits": {
-      "provider_rows": null,
+      "provider_rows": 3991672,
       "ingested_unique_lower_bound": 840,
-      "observed_fraction_lower_bound": null,
-      "provider_count_verified": false,
+      "observed_fraction_lower_bound": 0.00021044,
+      "provider_count_verified": true,
       "unique_count_is_exact": false,
       "historical_completeness_verified": false,
       "reason": "Sliding dedup window and changing provider data prevent exact full-history proof"
