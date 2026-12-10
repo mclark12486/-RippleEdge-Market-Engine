@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-09T18:56:44.313203+00:00",
+  "checked_at": "2026-12-10T08:17:31.981928+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 10337,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.00686853052142788,
+  "configured_pair_attempt_coverage": 0.006965270387926865,
   "configured_pair_success_coverage": 0.0,
   "configured_pairs": 20674,
-  "cursor": 792,
+  "cursor": 804,
   "failed_or_skipped_pairs_to_retry": [
-    "AKBA|chicago_building_permits",
-    "AKBA|nyc_dob_permits",
-    "AKCLY|chicago_building_permits",
-    "AKCLY|nyc_dob_permits",
-    "AKO-A|chicago_building_permits",
-    "AKO-A|nyc_dob_permits",
-    "AKO-B|chicago_building_permits",
-    "AKO-B|nyc_dob_permits",
-    "AKOM|chicago_building_permits",
-    "AKOM|nyc_dob_permits",
-    "AKPPS|chicago_building_permits",
-    "AKPPS|nyc_dob_permits"
+    "AKR|chicago_building_permits",
+    "AKR|nyc_dob_permits",
+    "AKTS|chicago_building_permits",
+    "AKTS|nyc_dob_permits",
+    "AKTX|chicago_building_permits",
+    "AKTX|nyc_dob_permits",
+    "AKZOF|chicago_building_permits",
+    "AKZOF|nyc_dob_permits",
+    "AKZOY|chicago_building_permits",
+    "AKZOY|nyc_dob_permits",
+    "ALAB|chicago_building_permits",
+    "ALAB|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -163,6 +163,8 @@
     "AIZ|nyc_dob_permits": "2026-12-09T05:04:43.627864+00:00",
     "AKBA|chicago_building_permits": "2026-12-09T18:56:44.313203+00:00",
     "AKBA|nyc_dob_permits": "2026-12-09T18:56:44.313203+00:00",
+    "AKR|chicago_building_permits": "2026-12-10T08:17:31.981928+00:00",
+    "AKR|nyc_dob_permits": "2026-12-10T08:17:31.981928+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -172,7 +174,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "Akebia Therapeutics, Inc.",
+      "company": "ACADIA REALTY TRUST",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -180,11 +182,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AKBA",
+      "symbol": "AKR",
       "trade_eligible": false
     },
     {
-      "company": "Akebia Therapeutics, Inc.",
+      "company": "ACADIA REALTY TRUST",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -192,67 +194,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AKBA",
+      "symbol": "AKR",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AKCLY",
+      "symbol": "AKTS",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AKCLY",
+      "symbol": "AKTS",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AKO-A",
+      "symbol": "AKTX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AKO-A",
+      "symbol": "AKTX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AKO-B",
+      "symbol": "AKZOF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AKO-B",
+      "symbol": "AKZOF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AKOM",
+      "symbol": "AKZOY",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AKOM",
+      "symbol": "AKZOY",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AKPPS",
+      "symbol": "ALAB",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AKPPS",
+      "symbol": "ALAB",
       "trade_eligible": false
     }
   ],
@@ -260,5 +262,5 @@
   "successful_pairs_ever": 0,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 142
+  "unique_pairs_attempted": 144
 }
