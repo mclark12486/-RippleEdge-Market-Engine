@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T19:02:15.350119+00:00",
+  "checked_at": "2026-12-10T08:20:08.542509+00:00",
   "sources": {
     "chicago_building_permits": {
       "status": "COUNT_OK",
@@ -9,7 +9,7 @@
     },
     "nyc_dob_permits": {
       "status": "COUNT_OK",
-      "reported_rows": 3991672,
+      "reported_rows": 3991705,
       "snapshot_consistent": false,
       "historical_completeness_verified": false
     }
