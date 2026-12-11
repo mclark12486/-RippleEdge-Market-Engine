@@ -1,7 +1,7 @@
 {
   "cash": 100,
   "equity": 100,
-  "last_session": "2026-12-09",
+  "last_session": "2026-12-10",
   "ledger": [
     {
       "cash": 100,
@@ -172,6 +172,16 @@
       "risk": "HOLD_OR_RESEARCH",
       "session": "2026-12-09",
       "sha256": "20cce8637c92ee592c498db0c9b01d110da56486a4e755cb5b32c529ee0352f9"
+    },
+    {
+      "cash": 100,
+      "day_return": 0.0,
+      "equity": 100,
+      "execution": "SIMULATED_CLOSE_ONLY_NOT_LIVE",
+      "paper_orders": [],
+      "risk": "HOLD_OR_RESEARCH",
+      "session": "2026-12-10",
+      "sha256": "c76fca4968c285b531239bef37dc34a10564563a423553884a03fc58bd97bf67"
     }
   ],
   "peak": 100,
