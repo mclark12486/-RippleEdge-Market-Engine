@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-11T18:07:49.655178+00:00",
+  "checked_at": "2026-12-12T09:32:32.052831+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 10337,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.007158750120924833,
+  "configured_pair_attempt_coverage": 0.007255489987423818,
   "configured_pair_success_coverage": 0.0,
   "configured_pairs": 20674,
-  "cursor": 828,
+  "cursor": 840,
   "failed_or_skipped_pairs_to_retry": [
-    "ALCO|chicago_building_permits",
-    "ALCO|nyc_dob_permits",
-    "ALCUF|chicago_building_permits",
-    "ALCUF|nyc_dob_permits",
-    "ALCWF|chicago_building_permits",
-    "ALCWF|nyc_dob_permits",
-    "ALCYF|chicago_building_permits",
-    "ALCYF|nyc_dob_permits",
-    "ALDA|chicago_building_permits",
-    "ALDA|nyc_dob_permits",
-    "ALDFF|chicago_building_permits",
-    "ALDFF|nyc_dob_permits"
+    "ALDS|chicago_building_permits",
+    "ALDS|nyc_dob_permits",
+    "ALDUF|chicago_building_permits",
+    "ALDUF|nyc_dob_permits",
+    "ALDWF|chicago_building_permits",
+    "ALDWF|nyc_dob_permits",
+    "ALDX|chicago_building_permits",
+    "ALDX|nyc_dob_permits",
+    "ALEC|chicago_building_permits",
+    "ALEC|nyc_dob_permits",
+    "ALF|chicago_building_permits",
+    "ALF|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -169,6 +169,8 @@
     "ALAR|nyc_dob_permits": "2026-12-11T02:01:01.889402+00:00",
     "ALCO|chicago_building_permits": "2026-12-11T18:07:49.655178+00:00",
     "ALCO|nyc_dob_permits": "2026-12-11T18:07:49.655178+00:00",
+    "ALDS|chicago_building_permits": "2026-12-12T09:32:32.052831+00:00",
+    "ALDS|nyc_dob_permits": "2026-12-12T09:32:32.052831+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -178,7 +180,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "ALICO, INC.",
+      "company": "APPlife Digital Solutions Inc",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -186,11 +188,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ALCO",
+      "symbol": "ALDS",
       "trade_eligible": false
     },
     {
-      "company": "ALICO, INC.",
+      "company": "APPlife Digital Solutions Inc",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -198,67 +200,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ALCO",
+      "symbol": "ALDS",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALCUF",
+      "symbol": "ALDUF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALCUF",
+      "symbol": "ALDUF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALCWF",
+      "symbol": "ALDWF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALCWF",
+      "symbol": "ALDWF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALCYF",
+      "symbol": "ALDX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALCYF",
+      "symbol": "ALDX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALDA",
+      "symbol": "ALEC",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALDA",
+      "symbol": "ALEC",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALDFF",
+      "symbol": "ALF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALDFF",
+      "symbol": "ALF",
       "trade_eligible": false
     }
   ],
@@ -266,5 +268,5 @@
   "successful_pairs_ever": 0,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 148
+  "unique_pairs_attempted": 150
 }
