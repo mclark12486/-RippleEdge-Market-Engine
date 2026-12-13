@@ -1,0 +1,26 @@
+{
+  "run_id": "20261213T100940011835Z",
+  "parent_run_id": "20261212T223539905474Z",
+  "attempted": 150,
+  "research_rows_appended": 149,
+  "primary_xbrl_retrieved": 72,
+  "funds_deferred_no_primary": 77,
+  "failed": 1,
+  "errors": [
+    {
+      "symbol": "TRBG",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "analysis_rows_before": 11257,
+  "analysis_rows_after": 11407,
+  "refresh_interval_days": 30,
+  "queue_policy": "new_issuers_first_then_stale_company_records; append_only",
+  "completed_equity_valuations": 0,
+  "verified_positive_catalysts": 0,
+  "coverage_denominator": 13332,
+  "run_primary_xbrl_fraction_of_universe_pct": 0.5401,
+  "status": "PARTIAL_ANALYSIS",
+  "sqlite_integrity": "ok",
+  "db_sha256": "be3f88dfb401a447f99377461546c386499bd5fdbe632d7e5a6c5f2d991216d6"
+}
