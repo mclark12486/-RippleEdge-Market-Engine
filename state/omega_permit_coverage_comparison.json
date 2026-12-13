@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T02:04:23.740665+00:00",
+  "checked_at": "2026-12-13T16:07:11.161233+00:00",
   "sources": {
     "chicago_building_permits": {
       "provider_rows": 855280,
@@ -11,7 +11,7 @@
       "reason": "Sliding dedup window and changing provider data prevent exact full-history proof"
     },
     "nyc_dob_permits": {
-      "provider_rows": 3991743,
+      "provider_rows": 3991775,
       "ingested_unique_lower_bound": 840,
       "observed_fraction_lower_bound": 0.00021043,
       "provider_count_verified": true,
