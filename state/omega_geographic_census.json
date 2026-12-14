@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-13T15:02:36.685203+00:00",
+  "checked_at": "2026-12-14T05:40:44.138659+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 10337,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.007448969720421786,
+  "configured_pair_attempt_coverage": 0.00754570958692077,
   "configured_pair_success_coverage": 0.0,
   "configured_pairs": 20674,
-  "cursor": 864,
+  "cursor": 876,
   "failed_or_skipped_pairs_to_retry": [
-    "ALGS|chicago_building_permits",
-    "ALGS|nyc_dob_permits",
-    "ALGT|chicago_building_permits",
-    "ALGT|nyc_dob_permits",
-    "ALH|chicago_building_permits",
-    "ALH|nyc_dob_permits",
-    "ALHC|chicago_building_permits",
-    "ALHC|nyc_dob_permits",
-    "ALIS|chicago_building_permits",
-    "ALIS|nyc_dob_permits",
-    "ALISR|chicago_building_permits",
-    "ALISR|nyc_dob_permits"
+    "ALISU|chicago_building_permits",
+    "ALISU|nyc_dob_permits",
+    "ALIT|chicago_building_permits",
+    "ALIT|nyc_dob_permits",
+    "ALK|chicago_building_permits",
+    "ALK|nyc_dob_permits",
+    "ALKS|chicago_building_permits",
+    "ALKS|nyc_dob_permits",
+    "ALKT|chicago_building_permits",
+    "ALKT|nyc_dob_permits",
+    "ALL|chicago_building_permits",
+    "ALL|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -175,6 +175,8 @@
     "ALFUU|nyc_dob_permits": "2026-12-13T01:35:46.901967+00:00",
     "ALGS|chicago_building_permits": "2026-12-13T15:02:36.685203+00:00",
     "ALGS|nyc_dob_permits": "2026-12-13T15:02:36.685203+00:00",
+    "ALISU|chicago_building_permits": "2026-12-14T05:40:44.138659+00:00",
+    "ALISU|nyc_dob_permits": "2026-12-14T05:40:44.138659+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -184,7 +186,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "Aligos Therapeutics, Inc.",
+      "company": "Calisa Acquisition Corp",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -192,11 +194,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ALGS",
+      "symbol": "ALISU",
       "trade_eligible": false
     },
     {
-      "company": "Aligos Therapeutics, Inc.",
+      "company": "Calisa Acquisition Corp",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -204,67 +206,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ALGS",
+      "symbol": "ALISU",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALGT",
+      "symbol": "ALIT",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALGT",
+      "symbol": "ALIT",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALH",
+      "symbol": "ALK",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALH",
+      "symbol": "ALK",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALHC",
+      "symbol": "ALKS",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALHC",
+      "symbol": "ALKS",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALIS",
+      "symbol": "ALKT",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALIS",
+      "symbol": "ALKT",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALISR",
+      "symbol": "ALL",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALISR",
+      "symbol": "ALL",
       "trade_eligible": false
     }
   ],
@@ -272,5 +274,5 @@
   "successful_pairs_ever": 0,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 154
+  "unique_pairs_attempted": 156
 }
