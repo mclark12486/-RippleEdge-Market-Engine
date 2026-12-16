@@ -106,1116 +106,1204 @@
         "status": "PARTIAL_NAME_SEARCH"
       }
     },
-    "checked_at": "2026-12-16T09:51:15.960847+00:00",
+    "checked_at": "2026-12-16T19:42:30.201623+00:00",
     "marketwide_all_categories_verified": false,
     "note": "No connector provides complete real-time coverage of every company or every event."
   },
-  "checked_at": "2026-12-16T09:51:15.958306+00:00",
+  "checked_at": "2026-12-16T19:42:30.196394+00:00",
   "events": [
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001437749-26-039959",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079616",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - YOUNG MORRIS S (0001078582) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:57:04-05:00"
+      "updated": "2026-12-16T14:42:04-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001437749-26-039959",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002170191-26-000001",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - AXT INC (0001051627) (Issuer)",
+      "title": "D - Expora Therapeutics, Inc. (0002170191) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:57:04-05:00"
+      "updated": "2026-12-16T14:41:58-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001437749-26-039958",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079615",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - YOUNG MORRIS S (0001078582) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:56:13-05:00"
+      "updated": "2026-12-16T14:41:56-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001437749-26-039958",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002170150-26-000001",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - AXT INC (0001051627) (Issuer)",
+      "title": "D - Quiet SP LP (0002170150) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:56:13-05:00"
+      "updated": "2026-12-16T14:41:49-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-498120",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079614",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - IonQ, Inc. (0001824920) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:55:03-05:00"
+      "updated": "2026-12-16T14:41:49-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-498120",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079613",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - de Masi Niccolo (0001480011) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:55:03-05:00"
+      "updated": "2026-12-16T14:41:41-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-498118",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-130086",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - IonQ, Inc. (0001824920) (Issuer)",
+      "title": "424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:54:04-05:00"
+      "updated": "2026-12-16T14:41:38-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-498118",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001231919-26-001729",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - DACIER PAUL T (0001189870) (Reporting)",
+      "title": "D - Upfront Secondary VI, L.P. (0002167842) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:54:04-05:00"
+      "updated": "2026-12-16T14:41:37-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137500",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079612",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "144 - Oei Khing Djien (0002092424) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:50:27-05:00"
+      "updated": "2026-12-16T14:41:33-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137500",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079611",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "144 - CYPHERPUNK TECHNOLOGIES INC. (0001509745) (Subject)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:50:27-05:00"
+      "updated": "2026-12-16T14:41:26-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001214659-26-015489",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079610",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - HANDLER RICHARD B (0001211677) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:47:12-05:00"
+      "updated": "2026-12-16T14:41:21-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001214659-26-015489",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079608",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Jefferies Financial Group Inc. (0000096223) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:47:12-05:00"
+      "updated": "2026-12-16T14:41:16-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001214659-26-015488",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079607",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - FRIEDMAN BRIAN P (0001275002) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:46:16-05:00"
+      "updated": "2026-12-16T14:41:12-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001214659-26-015488",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079606",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Jefferies Financial Group Inc. (0000096223) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:46:16-05:00"
+      "updated": "2026-12-16T14:41:08-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001924910-26-000002",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079605",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Sivaraman Rukmini (0001924910) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:43:55-05:00"
+      "updated": "2026-12-16T14:41:03-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001924910-26-000002",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079604",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - DROPBOX, INC. (0001467623) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:43:55-05:00"
+      "updated": "2026-12-16T14:40:59-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001366000-26-000003",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001214659-26-015511",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - DROPBOX, INC. (0001467623) (Issuer)",
+      "title": "424B2 - BANK OF MONTREAL /CAN/ (0000927971) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:43:29-05:00"
+      "updated": "2026-12-16T14:40:56-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001366000-26-000003",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079603",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Gottfried Randy (0001366000) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:43:29-05:00"
+      "updated": "2026-12-16T14:40:55-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001366000-26-000002",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079602",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "3 - DROPBOX, INC. (0001467623) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:42:42-05:00"
+      "updated": "2026-12-16T14:40:49-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001366000-26-000002",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079601",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "3 - Gottfried Randy (0001366000) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:42:42-05:00"
+      "updated": "2026-12-16T14:40:44-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001924910-26-000001",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079600",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "3 - Sivaraman Rukmini (0001924910) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:41:55-05:00"
+      "updated": "2026-12-16T14:40:38-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001924910-26-000001",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079599",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "3 - DROPBOX, INC. (0001467623) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:41:55-05:00"
+      "updated": "2026-12-16T14:40:34-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001796635-26-000014",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079598",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Unity Software Inc. (0001810806) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:40:55-05:00"
+      "updated": "2026-12-16T14:40:27-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001796635-26-000014",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079597",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Yahes Jarrod (0001796635) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:40:55-05:00"
+      "updated": "2026-12-16T14:40:19-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-129874",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0000894189-26-032693",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "S-3MEF - Oruka Therapeutics, Inc. (0000907654) (Filer)",
+      "title": "8-A12B - RBB Fund Trust (0001618627) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:37:18-05:00"
+      "updated": "2026-12-16T14:40:16-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0002148796-26-000001",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002054847-26-000061",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D/A - Ren Yinan (0002148796) (Filed by)",
+      "title": "CERT - Arrow Investments Trust (0001527428) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:29:19-05:00"
+      "updated": "2026-12-16T14:40:16-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0002148796-26-000001",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079596",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D/A - YYForce Inc. (0001985337) (Subject)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:29:19-05:00"
+      "updated": "2026-12-16T14:40:11-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-498098",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079595",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Navios Maritime Partners L.P. (0001415921) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:15:04-05:00"
+      "updated": "2026-12-16T14:40:04-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-498098",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079593",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Frangou Angeliki (0001310495) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:15:04-05:00"
+      "updated": "2026-12-16T14:39:56-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-056933",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079592",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Wendland Mark Paul (0002096174) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:15:03-05:00"
+      "updated": "2026-12-16T14:39:48-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-056933",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079591",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Canton Strategic Holdings, Inc. (0001861657) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:15:03-05:00"
+      "updated": "2026-12-16T14:39:41-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-056932",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079590",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Radkowski Angela Dominy (0002105789) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:15:02-05:00"
+      "updated": "2026-12-16T14:39:33-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-056932",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079589",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Canton Strategic Holdings, Inc. (0001861657) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:15:02-05:00"
+      "updated": "2026-12-16T14:39:25-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-498097",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079588",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D - ACCESS INDUSTRIES MANAGEMENT, LLC (0001508226) (Filed by)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:13:59-05:00"
+      "updated": "2026-12-16T14:39:19-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-498097",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0000074260-26-000112",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D - TREELINE BIOSCIENCES, INC. (0001162194) (Subject)",
+      "title": "4 - Smiddy Craig R (0001584069) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:13:59-05:00"
+      "updated": "2026-12-16T14:39:16-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-129870",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0000074260-26-000112",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D/A - SUBIN NEIL S (0001201333) (Filed by)",
+      "title": "4 - OLD REPUBLIC INTERNATIONAL CORP (0000074260) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:09:38-05:00"
+      "updated": "2026-12-16T14:39:16-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-129870",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079586",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D/A - Scully Royalty Ltd. (0000016859) (Subject)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:09:38-05:00"
+      "updated": "2026-12-16T14:39:14-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-498092",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0000731802-26-000163",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - WhiteHawk Minerals LLC (0002138531) (Reporting)",
+      "title": "4 - Ale John C. (0001548336) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:09:23-05:00"
+      "updated": "2026-12-16T14:39:10-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-498092",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0000731802-26-000163",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - WhiteHawk Minerals Corp. (0001921603) (Issuer)",
+      "title": "4 - ATMOS ENERGY CORP (0000731802) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:09:23-05:00"
+      "updated": "2026-12-16T14:39:10-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-498092",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079585",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Herz Daniel C (0001516921) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:09:23-05:00"
+      "updated": "2026-12-16T14:39:08-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137491",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079584",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Brookfield Corp Ltd. (0002161815) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:08:04-05:00"
+      "updated": "2026-12-16T14:39:03-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137491",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079583",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Madon Cyrus (0001504746) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:08:04-05:00"
+      "updated": "2026-12-16T14:38:57-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137490",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079582",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Brookfield Corp Ltd. (0002161815) (Issuer)",
+      "title": "4 - Bharathi Sandeep (0001975808) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:07:30-05:00"
+      "updated": "2026-12-16T14:38:53-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137490",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079582",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Pollock Samuel James Bernard (0002122574) (Reporting)",
+      "title": "4 - Marvell Technology, Inc. (0001835632) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:07:30-05:00"
+      "updated": "2026-12-16T14:38:53-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-498089",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079581",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - ROBIN HOWARD W (0001206869) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:07:00-05:00"
+      "updated": "2026-12-16T14:38:52-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-498089",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079580",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - NEKTAR THERAPEUTICS (0000906709) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:07:00-05:00"
+      "updated": "2026-12-16T14:38:46-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137489",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079579",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Brookfield Corp Ltd. (0002161815) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:06:58-05:00"
+      "updated": "2026-12-16T14:38:40-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137489",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079578",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Goodman Nicholas Howard (0002014589) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:06:58-05:00"
+      "updated": "2026-12-16T14:38:35-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137488",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002170676-26-000001",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Brookfield Corp Ltd. (0002161815) (Issuer)",
+      "title": "D - Price Warrior Holdings, LP (0002170676) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:06:25-05:00"
+      "updated": "2026-12-16T14:38:34-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137488",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079577",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Beber Justin B. (0001790472) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:06:25-05:00"
+      "updated": "2026-12-16T14:38:29-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-129868",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079576",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Zelnick Kaufman Beth (0002004480) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:05:49-05:00"
+      "updated": "2026-12-16T14:38:24-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-129868",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079575",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - CorMedix Inc. (0001410098) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:05:49-05:00"
+      "updated": "2026-12-16T14:38:19-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137487",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079574",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Brookfield Corp Ltd. (0002161815) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:04:40-05:00"
+      "updated": "2026-12-16T14:38:15-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137487",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079573",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Flatt Bruce (0001504711) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:04:40-05:00"
+      "updated": "2026-12-16T14:38:11-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-129865",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079571",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "3 - May Dane Austin (0002151125) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:01:38-05:00"
+      "updated": "2026-12-16T14:38:06-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-129865",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079570",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "3 - NorthStrive Acquisition Corp I. (0002133719) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:01:38-05:00"
+      "updated": "2026-12-16T14:38:01-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-498081",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079569",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Mann Elizabeth (0001946842) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:00:09-05:00"
+      "updated": "2026-12-16T14:37:53-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-498081",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079568",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Verisk Analytics, Inc. (0001442145) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T21:00:09-05:00"
+      "updated": "2026-12-16T14:37:46-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079442",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079567",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - MacNevin William K. (0001961807) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:57:33-05:00"
+      "updated": "2026-12-16T14:37:38-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079442",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079566",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - SSR MINING INC. (0000921638) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:57:33-05:00"
+      "updated": "2026-12-16T14:37:31-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079440",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079565",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Sparks Michael John (0001901319) (Reporting)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:51:25-05:00"
+      "updated": "2026-12-16T14:37:23-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079440",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079564",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - SSR MINING INC. (0000921638) (Issuer)",
+      "title": "497K - NEUBERGER BERMAN EQUITY FUNDS (0000044402) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:51:25-05:00"
+      "updated": "2026-12-16T14:37:15-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-056929",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950103-26-019350",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Jiang Zhanpeng (0002158024) (Reporting)",
+      "title": "424B2 - ROYAL BANK OF CANADA (0001000275) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:51:13-05:00"
+      "updated": "2026-12-16T14:36:56-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-056929",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001959173-26-008868",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Cingulate Inc. (0001862150) (Issuer)",
+      "title": "144 - CARLSMED, INC. (0001794546) (Subject)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:51:13-05:00"
+      "updated": "2026-12-16T14:36:35-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079438",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001959173-26-008868",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Antal Rodney (0001901366) (Reporting)",
+      "title": "144 - Greenstein Leonard M. (0001519692) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:50:47-05:00"
+      "updated": "2026-12-16T14:36:35-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079438",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079563",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - SSR MINING INC. (0000921638) (Issuer)",
+      "title": "497K - Neuberger Berman ETF Trust (0001506001) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:50:47-05:00"
+      "updated": "2026-12-16T14:36:13-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-056928",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079562",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "3 - Jiang Zhanpeng (0002158024) (Reporting)",
+      "title": "497K - Neuberger Berman ETF Trust (0001506001) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:50:42-05:00"
+      "updated": "2026-12-16T14:36:06-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-056928",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079561",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "3 - Cingulate Inc. (0001862150) (Issuer)",
+      "title": "497K - Neuberger Berman ETF Trust (0001506001) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:50:42-05:00"
+      "updated": "2026-12-16T14:35:58-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079437",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002023756-26-000048",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Farid Fady Adel Edward (0001902385) (Reporting)",
+      "title": "ABS-EE - Ford Credit Auto Owner Trust 2024-B (0002023756) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:50:20-05:00"
+      "updated": "2026-12-16T14:35:57-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079437",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0000876661-26-001022",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - SSR MINING INC. (0000921638) (Issuer)",
+      "title": "CERT - ADVISORS SERIES TRUST (0001027596) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:50:20-05:00"
+      "updated": "2026-12-16T14:35:55-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079435",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079560",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Thomopoulos Joanne (0002015950) (Reporting)",
+      "title": "497K - Neuberger Berman ETF Trust (0001506001) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:48:47-05:00"
+      "updated": "2026-12-16T14:35:51-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079435",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079559",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - SSR MINING INC. (0000921638) (Issuer)",
+      "title": "497K - Neuberger Berman ETF Trust (0001506001) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:48:47-05:00"
+      "updated": "2026-12-16T14:35:43-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079433",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079558",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Ebbett John (0001934848) (Reporting)",
+      "title": "497K - Neuberger Berman ETF Trust (0001506001) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:47:46-05:00"
+      "updated": "2026-12-16T14:35:37-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079433",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-130081",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - SSR MINING INC. (0000921638) (Issuer)",
+      "title": "424B2 - JPMorgan Chase Financial Co. LLC (0001665650) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:47:46-05:00"
+      "updated": "2026-12-16T14:35:35-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079431",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-130081",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Farnsworth Russell (0001901355) (Reporting)",
+      "title": "424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:45:58-05:00"
+      "updated": "2026-12-16T14:35:35-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079431",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079557",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - SSR MINING INC. (0000921638) (Issuer)",
+      "title": "497K - Neuberger Berman ETF Trust (0001506001) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:45:58-05:00"
+      "updated": "2026-12-16T14:35:29-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079428",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079556",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Malchuk Daniel (0001891553) (Reporting)",
+      "title": "497K - Neuberger Berman ETF Trust (0001506001) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:43:59-05:00"
+      "updated": "2026-12-16T14:35:22-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079428",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079555",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - SSR MINING INC. (0000921638) (Issuer)",
+      "title": "497K - Neuberger Berman ETF Trust (0001506001) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:43:59-05:00"
+      "updated": "2026-12-16T14:35:14-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079426",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079554",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Priestly Kay G (0001360864) (Reporting)",
+      "title": "497K - Neuberger Berman ETF Trust (0001506001) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:43:06-05:00"
+      "updated": "2026-12-16T14:35:09-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079426",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001214659-26-015510",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - SSR MINING INC. (0000921638) (Issuer)",
+      "title": "424B2 - BANK OF MONTREAL /CAN/ (0000927971) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:43:06-05:00"
+      "updated": "2026-12-16T14:34:55-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079425",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001969223-26-001279",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Niew Jeffrey (0001535760) (Reporting)",
+      "title": "144 - Farkas K Christopher (0001621241) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:42:34-05:00"
+      "updated": "2026-12-16T14:34:37-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079425",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001969223-26-001279",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Commercial Vehicle Group, Inc. (0001290900) (Issuer)",
+      "title": "144 - CURTISS WRIGHT CORP (0000026324) (Subject)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:42:34-05:00"
+      "updated": "2026-12-16T14:34:37-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0002030489-26-000004",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002054847-26-000059",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Davison Stuart (0002030489) (Reporting)",
+      "title": "CERT - Arrow Investments Trust (0001527428) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:42:17-05:00"
+      "updated": "2026-12-16T14:34:31-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0002030489-26-000004",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950103-26-019349",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - StoneX Group Inc. (0000913760) (Issuer)",
+      "title": "424B2 - ROYAL BANK OF CANADA (0001000275) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:42:17-05:00"
+      "updated": "2026-12-16T14:34:22-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0002157538-26-000006",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0000908834-26-000618",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - DiCiollo Anthony J (0002157538) (Reporting)",
+      "title": "D - MPC MULTI STATE MY ICF 3, LLC (0002169298) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:41:44-05:00"
+      "updated": "2026-12-16T14:33:31-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0002157538-26-000006",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001918704-26-039421",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - StoneX Group Inc. (0000913760) (Issuer)",
+      "title": "FWP - BofA Finance LLC (0001682472) (Subject)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:41:44-05:00"
+      "updated": "2026-12-16T14:32:55-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001511110-26-000015",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-130079",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Rotsztain Diego (0001511110) (Reporting)",
+      "title": "424B2 - JPMorgan Chase Financial Co. LLC (0001665650) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:41:09-05:00"
+      "updated": "2026-12-16T14:32:47-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001511110-26-000015",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-130079",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - StoneX Group Inc. (0000913760) (Issuer)",
+      "title": "424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:41:09-05:00"
+      "updated": "2026-12-16T14:32:47-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001569789-26-000021",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-130080",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Smith Philip Andrew (0001569789) (Reporting)",
+      "title": "4 - JBS N.V. (0001791942) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:40:43-05:00"
+      "updated": "2026-12-16T14:32:35-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001569789-26-000021",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-130080",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - StoneX Group Inc. (0000913760) (Issuer)",
+      "title": "4 - Tomazoni Gilberto (0001600748) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:40:43-05:00"
+      "updated": "2026-12-16T14:32:35-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079422",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137815",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Booth Brian R (0001901357) (Reporting)",
+      "title": "4 - Grant Sharyn I (0001986489) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:37:44-05:00"
+      "updated": "2026-12-16T14:32:08-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079422",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137815",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - SSR MINING INC. (0000921638) (Issuer)",
+      "title": "4 - Summit Healthcare REIT, Inc (0001310383) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:37:44-05:00"
+      "updated": "2026-12-16T14:32:08-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079420",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001918704-26-039419",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - BATES THOMAS R JR (0001230117) (Reporting)",
+      "title": "424B2 - BofA Finance LLC (0001682472) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:37:09-05:00"
+      "updated": "2026-12-16T14:31:58-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079420",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001918704-26-039419",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - SSR MINING INC. (0000921638) (Issuer)",
+      "title": "424B2 - BANK OF AMERICA CORP /DE/ (0000070858) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:37:09-05:00"
+      "updated": "2026-12-16T14:31:58-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137483",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001918704-26-039420",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "3 - Kartoon Studios Acquisition Corp (0002160422) (Issuer)",
+      "title": "FWP - BANK OF AMERICA CORP /DE/ (0000070858) (Subject)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:36:37-05:00"
+      "updated": "2026-12-16T14:31:53-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137483",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-130077",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "3 - Jaffa Michael (0001738277) (Reporting)",
+      "title": "424B3 - JPMorgan Chase Financial Co. LLC (0001665650) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:36:37-05:00"
+      "updated": "2026-12-16T14:31:48-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079418",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-130077",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Mullen Laura M (0001864062) (Reporting)",
+      "title": "424B3 - JPMORGAN CHASE & CO (0000019617) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:36:23-05:00"
+      "updated": "2026-12-16T14:31:48-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079418",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001790261-26-000022",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - SSR MINING INC. (0000921638) (Issuer)",
+      "title": "4 - Shackley Brian Charles (0001790261) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:36:23-05:00"
+      "updated": "2026-12-16T14:31:15-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079416",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001790261-26-000022",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Swager Karen A (0001762750) (Reporting)",
+      "title": "4 - AeroVironment Inc (0001368622) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:35:50-05:00"
+      "updated": "2026-12-16T14:31:15-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079416",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950103-26-019348",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - SSR MINING INC. (0000921638) (Issuer)",
+      "title": "424B2 - ROYAL BANK OF CANADA (0001000275) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-15T20:35:50-05:00"
+      "updated": "2026-12-16T14:30:34-05:00"
     }
   ],
   "feed_entries": 100,
   "new_filings": 100,
   "seen_ids": [
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079616",
+    "urn:tag:sec.gov,2008:accession-number=0002170191-26-000001",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079615",
+    "urn:tag:sec.gov,2008:accession-number=0002170150-26-000001",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079614",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079613",
+    "urn:tag:sec.gov,2008:accession-number=0001213900-26-130086",
+    "urn:tag:sec.gov,2008:accession-number=0001231919-26-001729",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079612",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079611",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079610",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079608",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079607",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079606",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079605",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079604",
+    "urn:tag:sec.gov,2008:accession-number=0001214659-26-015511",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079603",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079602",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079601",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079600",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079599",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079598",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079597",
+    "urn:tag:sec.gov,2008:accession-number=0000894189-26-032693",
+    "urn:tag:sec.gov,2008:accession-number=0002054847-26-000061",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079596",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079595",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079593",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079592",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079591",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079590",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079589",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079588",
+    "urn:tag:sec.gov,2008:accession-number=0000074260-26-000112",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079586",
+    "urn:tag:sec.gov,2008:accession-number=0000731802-26-000163",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079585",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079584",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079583",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079582",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079581",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079580",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079579",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079578",
+    "urn:tag:sec.gov,2008:accession-number=0002170676-26-000001",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079577",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079576",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079575",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079574",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079573",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079571",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079570",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079569",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079568",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079567",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079566",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079565",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079564",
+    "urn:tag:sec.gov,2008:accession-number=0000950103-26-019350",
+    "urn:tag:sec.gov,2008:accession-number=0001959173-26-008868",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079563",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079562",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079561",
+    "urn:tag:sec.gov,2008:accession-number=0002023756-26-000048",
+    "urn:tag:sec.gov,2008:accession-number=0000876661-26-001022",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079560",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079559",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079558",
+    "urn:tag:sec.gov,2008:accession-number=0001213900-26-130081",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079557",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079556",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079555",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079554",
+    "urn:tag:sec.gov,2008:accession-number=0001214659-26-015510",
+    "urn:tag:sec.gov,2008:accession-number=0001969223-26-001279",
+    "urn:tag:sec.gov,2008:accession-number=0002054847-26-000059",
+    "urn:tag:sec.gov,2008:accession-number=0000950103-26-019349",
+    "urn:tag:sec.gov,2008:accession-number=0000908834-26-000618",
+    "urn:tag:sec.gov,2008:accession-number=0001918704-26-039421",
+    "urn:tag:sec.gov,2008:accession-number=0001213900-26-130079",
+    "urn:tag:sec.gov,2008:accession-number=0001213900-26-130080",
+    "urn:tag:sec.gov,2008:accession-number=0001104659-26-137815",
+    "urn:tag:sec.gov,2008:accession-number=0001918704-26-039419",
+    "urn:tag:sec.gov,2008:accession-number=0001918704-26-039420",
+    "urn:tag:sec.gov,2008:accession-number=0001213900-26-130077",
+    "urn:tag:sec.gov,2008:accession-number=0001790261-26-000022",
+    "urn:tag:sec.gov,2008:accession-number=0000950103-26-019348",
     "urn:tag:sec.gov,2008:accession-number=0001437749-26-039959",
     "urn:tag:sec.gov,2008:accession-number=0001437749-26-039958",
     "urn:tag:sec.gov,2008:accession-number=0001193125-26-498120",
