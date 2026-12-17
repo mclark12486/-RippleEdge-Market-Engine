@@ -106,1116 +106,1386 @@
         "status": "PARTIAL_NAME_SEARCH"
       }
     },
-    "checked_at": "2026-12-17T07:08:38.239054+00:00",
+    "checked_at": "2026-12-17T14:15:32.713241+00:00",
     "marketwide_all_categories_verified": false,
     "note": "No connector provides complete real-time coverage of every company or every event."
   },
-  "checked_at": "2026-12-17T07:08:38.236695+00:00",
+  "checked_at": "2026-12-17T14:15:32.711219+00:00",
   "events": [
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500203",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001137360-26-001136",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Alphabet Inc. (0001652044) (Issuer)",
+      "title": "485BXT - VanEck ETF Trust (0001137360) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:57:30-05:00"
+      "updated": "2026-12-17T09:13:20-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500203",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001137360-26-001136",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Washington Robin L (0001327145) (Reporting)",
+      "title": "485BXT - VanEck ETF Trust (0001137360) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:57:30-05:00"
+      "updated": "2026-12-17T09:13:20-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079901",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001137360-26-001135",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Hacker Severin (0001870272) (Reporting)",
+      "title": "485BXT - VanEck ETF Trust (0001137360) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:50:36-05:00"
+      "updated": "2026-12-17T09:12:48-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079901",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001137360-26-001135",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Duolingo, Inc. (0001562088) (Issuer)",
+      "title": "485BXT - VanEck ETF Trust (0001137360) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:50:36-05:00"
+      "updated": "2026-12-17T09:12:48-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500196",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500457",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D/A - Irrevocable Larson Family Investment Trust (0002022157) (Filed by)",
+      "title": "8-K - WOLFSPEED, INC. (0000895419) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:49:29-05:00"
+      "updated": "2026-12-17T09:12:07-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "legal_litigation",
+        "research_developments",
+        "earnings_guidance"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "10-Q",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500196",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002159541-26-000051",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D/A - IMMERSION CORP (0001058811) (Subject)",
+      "title": "10-Q - ALEXANDER TECH CORP (0001347491) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:49:29-05:00"
+      "updated": "2026-12-17T09:11:18-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500189",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002105471-26-000011",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Alphabet Inc. (0001652044) (Issuer)",
+      "title": "D/A - Nationwide Private Placement Variable Account PPLI - A (0002105471) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:46:39-05:00"
+      "updated": "2026-12-17T09:11:11-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500189",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001999371-26-027816",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Hennessy John L. (0001198046) (Reporting)",
+      "title": "8-A12B - Tidal Trust IV (0002043390) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:46:39-05:00"
+      "updated": "2026-12-17T09:11:03-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001367",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002049796-26-000001",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - AerCap Holdings N.V. (0001378789) (Issuer)",
+      "title": "D/A - Mission Pure Alpha Onshore LP (0002049796) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:45:03-05:00"
+      "updated": "2026-12-17T09:09:45-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001367",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500446",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - PARKER W DOUGLAS (0001249552) (Reporting)",
+      "title": "8-K - Fidelity Private Credit Fund (0001920453) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:45:03-05:00"
+      "updated": "2026-12-17T09:09:16-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001585521-26-000179",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001172661-26-005500",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Yuan Eric S. (0001773298) (Reporting)",
+      "title": "13F-HR - Prosperity Wealth Management, Inc. (0001991463) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:44:09-05:00"
+      "updated": "2026-12-17T09:08:38-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001585521-26-000179",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001999371-26-027815",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Zoom Communications, Inc. (0001585521) (Issuer)",
+      "title": "485BXT - Tidal Trust I (0001742912) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:44:09-05:00"
+      "updated": "2026-12-17T09:08:25-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001366",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001999371-26-027815",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - AerCap Holdings N.V. (0001378789) (Issuer)",
+      "title": "485BXT - Tidal Trust I (0001742912) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:42:38-05:00"
+      "updated": "2026-12-17T09:08:25-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001366",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500444",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - LAWRENCE JAMES A (0001220006) (Reporting)",
+      "title": "S-3ASR - Avere Therapeutics, Inc. (0001661059) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:42:38-05:00"
+      "updated": "2026-12-17T09:08:11-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137990",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001172661-26-005499",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "144 - Oei Khing Djien (0002092424) (Reporting)",
+      "title": "13F-HR - Prosperity Wealth Management, Inc. (0001991463) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:41:08-05:00"
+      "updated": "2026-12-17T09:07:48-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-137990",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001216194-26-000008",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "144 - CYPHERPUNK TECHNOLOGIES INC. (0001509745) (Subject)",
+      "title": "4 - HOLLIDAY MARC (0001216194) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:41:08-05:00"
+      "updated": "2026-12-17T09:07:09-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001365",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001216194-26-000008",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Jarman Victoria Clare (0002122853) (Reporting)",
+      "title": "4 - SL GREEN REALTY CORP (0001040971) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:40:51-05:00"
+      "updated": "2026-12-17T09:07:09-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001365",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002158981-26-000001",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - AerCap Holdings N.V. (0001378789) (Issuer)",
+      "title": "D - SPSL Fund 1, LP (0002158981) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:40:51-05:00"
+      "updated": "2026-12-17T09:06:27-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-057101",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002003089-26-000001",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D/A - Wealthford Capital Ltd (0002015052) (Filed by)",
+      "title": "D/A - Rangoli India Fund (0002003089) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:38:27-05:00"
+      "updated": "2026-12-17T09:05:58-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-057101",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002170699-26-000001",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D/A - LOBO TECHNOLOGIES LTD. (0001932072) (Subject)",
+      "title": "D - Chucao FOF I, LP (0002170699) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:38:27-05:00"
+      "updated": "2026-12-17T09:05:38-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "earnings_guidance"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "6-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500186",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001292814-26-005574",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Alphabet Inc. (0001652044) (Issuer)",
+      "title": "6-K - Sigma Lithium Corp (0001848309) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:37:38-05:00"
+      "updated": "2026-12-17T09:03:09-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500186",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0000902664-26-004874",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - DOERR L JOHN (0001032455) (Reporting)",
+      "title": "D/A - Forest Timber Fund L.P. (0002048862) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:37:38-05:00"
+      "updated": "2026-12-17T09:02:18-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-057100",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001062993-26-006594",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - LOBO TECHNOLOGIES LTD. (0001932072) (Issuer)",
+      "title": "8-K - Enertopia Corp. (0001346022) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:36:23-05:00"
+      "updated": "2026-12-17T09:02:16-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-057100",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-138118",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Xu Huajian (0001846554) (Reporting)",
+      "title": "8-K - HUDSON TECHNOLOGIES INC /NY (0000925528) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:36:23-05:00"
+      "updated": "2026-12-17T09:00:40-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001864306-26-000010",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001829126-26-013531",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Gardner Jason M. (0001864306) (Reporting)",
+      "title": "8-K - Future Vision II Acquisition Corp. (0002010653) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:35:28-05:00"
+      "updated": "2026-12-17T09:00:32-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001864306-26-000010",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079978",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Marqeta, Inc. (0001522540) (Issuer)",
+      "title": "8-K - MAMMOTH ENERGY SERVICES, INC. (0001679268) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:35:28-05:00"
+      "updated": "2026-12-17T09:00:14-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "earnings_guidance"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "6-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001364",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-057142",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - AerCap Holdings N.V. (0001378789) (Issuer)",
+      "title": "6-K - Real Messenger Corp (0001983324) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:35:25-05:00"
+      "updated": "2026-12-17T09:00:12-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001364",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002169720-26-000001",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Warden Robert G (0001307062) (Reporting)",
+      "title": "D - Visionaries Fund III GmbH & Co. KG (0002169720) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:35:25-05:00"
+      "updated": "2026-12-17T09:00:10-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079897",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950103-26-019385",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - McKinney Paul D. (0001622419) (Reporting)",
+      "title": "144 - Chen Rui (0001765369) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:35:24-05:00"
+      "updated": "2026-12-17T09:00:08-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079897",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950103-26-019385",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - RING ENERGY, INC. (0001384195) (Issuer)",
+      "title": "144 - Bilibili Inc. (0001723690) (Subject)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:35:24-05:00"
+      "updated": "2026-12-17T09:00:08-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000905148-26-005369",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-138117",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Martin James Anthony (0002105348) (Reporting)",
+      "title": "8-K - INNOVATIVE SOLUTIONS & SUPPORT INC (0000836690) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:35:22-05:00"
+      "updated": "2026-12-17T08:57:36-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000905148-26-005369",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002081111-26-000223",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Lumexa Imaging Holdings, Inc. (0002071288) (Issuer)",
+      "title": "D/A - CW Strategic Real Estate Fund, LLC (0002031301) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:35:22-05:00"
+      "updated": "2026-12-17T08:55:55-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000905148-26-005370",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001140361-26-048431",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Stewart Russell (0002101137) (Reporting)",
+      "title": "4 - Columbia Seligman Premium Technology Growth Fund, Inc. (0001471420) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:35:21-05:00"
+      "updated": "2026-12-17T08:54:56-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000905148-26-005370",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001140361-26-048431",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Lumexa Imaging Holdings, Inc. (0002071288) (Issuer)",
+      "title": "4 - Clarke Michael G (0001291099) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:35:21-05:00"
+      "updated": "2026-12-17T08:54:56-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "earnings_guidance"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "6-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000905148-26-005372",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-130305",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Lumexa Imaging Holdings, Inc. (0002071288) (Issuer)",
+      "title": "6-K - Nano Labs Ltd (0001872302) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:35:19-05:00"
+      "updated": "2026-12-17T08:54:52-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000905148-26-005372",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001437749-26-040098",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Zulla Caitlin (0002031509) (Reporting)",
+      "title": "8-K - AYTU BIOPHARMA, INC (0001385818) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:35:19-05:00"
+      "updated": "2026-12-17T08:54:19-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000905148-26-005371",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500431",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Walker James Edward Jr. (0002102971) (Reporting)",
+      "title": "8-K - Pathfinder Bancorp, Inc. (0001609065) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:35:18-05:00"
+      "updated": "2026-12-17T08:53:50-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000905148-26-005371",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0000933691-26-000570",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Lumexa Imaging Holdings, Inc. (0002071288) (Issuer)",
+      "title": "497 - Jackson Credit Opportunities Fund (0001982467) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:35:18-05:00"
+      "updated": "2026-12-17T08:53:37-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-057099",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001918704-26-039465",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "3/A - LOBO TECHNOLOGIES LTD. (0001932072) (Issuer)",
+      "title": "424B2 - BofA Finance LLC (0001682472) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:34:49-05:00"
+      "updated": "2026-12-17T08:51:55-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-057099",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001918704-26-039465",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "3/A - Xu Huajian (0001846554) (Reporting)",
+      "title": "424B2 - BANK OF AMERICA CORP /DE/ (0000070858) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:34:49-05:00"
+      "updated": "2026-12-17T08:51:55-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001870987-26-000035",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001140361-26-048428",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Sumner Crystal (0001870987) (Reporting)",
+      "title": "4 - Clarke Michael G (0001291099) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:34:39-05:00"
+      "updated": "2026-12-17T08:50:27-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001870987-26-000035",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001140361-26-048428",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Marqeta, Inc. (0001522540) (Issuer)",
+      "title": "4 - TRI-CONTINENTAL Corp (0000099614) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:34:39-05:00"
+      "updated": "2026-12-17T08:50:27-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "earnings_guidance"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "6-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001363",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-057141",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Walsh Michael George (0001715240) (Reporting)",
+      "title": "6-K - Basel Medical Group Ltd (0002004489) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:33:38-05:00"
+      "updated": "2026-12-17T08:50:11-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001363",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500423",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - AerCap Holdings N.V. (0001378789) (Issuer)",
+      "title": "8-K - IN8BIO, INC. (0001740279) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:33:38-05:00"
+      "updated": "2026-12-17T08:49:31-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "earnings_guidance"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "6-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001362",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-057140",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - VanBelle Jennifer (0002076120) (Reporting)",
+      "title": "6-K - MIXED MARTIAL ARTS GROUP LTD (0001981519) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:31:21-05:00"
+      "updated": "2026-12-17T08:45:06-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "earnings_guidance"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "6-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001362",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0000933267-26-000105",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - AerCap Holdings N.V. (0001378789) (Issuer)",
+      "title": "6-K - IRSA INVESTMENTS & REPRESENTATIONS INC (0000933267) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:31:21-05:00"
+      "updated": "2026-12-17T08:44:25-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "earnings_guidance"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "6-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500181",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-057139",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - TKO Group Holdings, Inc. (0001973266) (Issuer)",
+      "title": "6-K - Nuran Wireless Inc. (0001680637) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:30:08-05:00"
+      "updated": "2026-12-17T08:42:50-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500181",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079977",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Khan Nick (0001821220) (Reporting)",
+      "title": "4 - Herring Todd L (0001710848) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:30:08-05:00"
+      "updated": "2026-12-17T08:40:48-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-057098",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079977",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D - Zheng Yushan J. (0002162011) (Filed by)",
+      "title": "4 - ACNB CORP (0000715579) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:29:59-05:00"
+      "updated": "2026-12-17T08:40:48-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-057097",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079976",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D - Wang David Yi (0002160483) (Filed by)",
+      "title": "4 - Stock Alan J (0001343134) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:29:59-05:00"
+      "updated": "2026-12-17T08:40:42-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-057096",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079976",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13G - ZHOU WEIHAO (0002159179) (Filed by)",
+      "title": "4 - ACNB CORP (0000715579) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:29:59-05:00"
+      "updated": "2026-12-17T08:40:42-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-057096",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079975",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13G - Goodvision AI Holding Ltd (0002026767) (Subject)",
+      "title": "4 - Draganosky Eugene J. (0002055135) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:29:59-05:00"
+      "updated": "2026-12-17T08:40:37-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-057097",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079975",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D - Goodvision AI Holding Ltd (0002026767) (Subject)",
+      "title": "4 - ACNB CORP (0000715579) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:29:59-05:00"
+      "updated": "2026-12-17T08:40:37-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-057098",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079974",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D - Goodvision AI Holding Ltd (0002026767) (Subject)",
+      "title": "4 - Lott James J (0001399227) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:29:59-05:00"
+      "updated": "2026-12-17T08:40:32-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001361",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079974",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Forst Rita (0002024820) (Reporting)",
+      "title": "4 - ACNB CORP (0000715579) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:29:25-05:00"
+      "updated": "2026-12-17T08:40:32-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001361",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079973",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - AerCap Holdings N.V. (0001378789) (Issuer)",
+      "title": "4 - Carson Elizabeth F. (0002055139) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:29:25-05:00"
+      "updated": "2026-12-17T08:40:26-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001360",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079973",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - AerCap Holdings N.V. (0001378789) (Issuer)",
+      "title": "4 - ACNB CORP (0000715579) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:26:52-05:00"
+      "updated": "2026-12-17T08:40:26-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001360",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002156917-26-000001",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - DACIER PAUL T (0001189870) (Reporting)",
+      "title": "D - Westholme Infrastructure Investments Inc. (0002156917) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:26:52-05:00"
+      "updated": "2026-12-17T08:40:23-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001359",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079972",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Cartwright Stacey (0001793588) (Reporting)",
+      "title": "4 - Polli John M. (0002055170) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:25:14-05:00"
+      "updated": "2026-12-17T08:40:21-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0000950157-26-001359",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079972",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - AerCap Holdings N.V. (0001378789) (Issuer)",
+      "title": "4 - ACNB CORP (0000715579) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:25:14-05:00"
+      "updated": "2026-12-17T08:40:21-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500169",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001444157-26-000034",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Alphabet Inc. (0001652044) (Issuer)",
+      "title": "4 - Rothenstein David M (0001444157) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:22:05-05:00"
+      "updated": "2026-12-17T08:40:18-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500169",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001444157-26-000034",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Ferguson Roger W. Jr. (0001487637) (Reporting)",
+      "title": "4 - CIENA CORP (0000936395) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:22:05-05:00"
+      "updated": "2026-12-17T08:40:18-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001062993-26-006584",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079971",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D/A - Saba Capital Management, L.P. (0001510281) (Filed by)",
+      "title": "4 - Chaney Kimberly S (0001800429) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:19:18-05:00"
+      "updated": "2026-12-17T08:40:15-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001062993-26-006584",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079971",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "SCHEDULE 13D/A - NEW GERMANY FUND INC (0000858706) (Subject)",
+      "title": "4 - ACNB CORP (0000715579) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:19:18-05:00"
+      "updated": "2026-12-17T08:40:15-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-130234",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079970",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Zeo Energy Corp. (0001865506) (Issuer)",
+      "title": "4 - Chiaruttini Alexandra C (0001828738) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:16:03-05:00"
+      "updated": "2026-12-17T08:40:10-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-130234",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079970",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - BRIDGEWATER TIMOTHY A (0001281253) (Reporting)",
+      "title": "4 - ACNB CORP (0000715579) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:16:03-05:00"
+      "updated": "2026-12-17T08:40:10-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500151",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079969",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Navios Maritime Partners L.P. (0001415921) (Issuer)",
+      "title": "4 - Seibel Donald Arthur Jr (0001710898) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:15:03-05:00"
+      "updated": "2026-12-17T08:40:05-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500151",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079969",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Frangou Angeliki (0001310495) (Reporting)",
+      "title": "4 - ACNB CORP (0000715579) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:15:03-05:00"
+      "updated": "2026-12-17T08:40:05-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001140361-26-048386",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079968",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - KRAKacquisition Corp (0002082119) (Issuer)",
+      "title": "4 - Newell Donna M (0001549564) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:08:46-05:00"
+      "updated": "2026-12-17T08:39:59-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001140361-26-048386",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079968",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Revsin Boris (0001848365) (Reporting)",
+      "title": "4 - ACNB CORP (0000715579) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:08:46-05:00"
+      "updated": "2026-12-17T08:39:59-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001794004-26-000013",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079967",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Rubenstein Gordon (0001794004) (Reporting)",
+      "title": "4 - ELSNER FRANK III (0001271480) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:05:37-05:00"
+      "updated": "2026-12-17T08:39:54-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001794004-26-000013",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001628280-26-079967",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Accel Entertainment, Inc. (0001698991) (Issuer)",
+      "title": "4 - ACNB CORP (0000715579) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:05:37-05:00"
+      "updated": "2026-12-17T08:39:54-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "earnings_guidance"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "6-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001794156-26-000042",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001062993-26-006592",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Rubenstein Andrew H. (0001794156) (Reporting)",
+      "title": "6-K - Bitzero Holdings Inc. (0002100457) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:05:26-05:00"
+      "updated": "2026-12-17T08:39:39-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001794156-26-000042",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-138113",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Accel Entertainment, Inc. (0001698991) (Issuer)",
+      "title": "4 - Li Tie (0001966264) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:05:26-05:00"
+      "updated": "2026-12-17T08:38:54-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500129",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001104659-26-138113",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Alphabet Inc. (0001652044) (Issuer)",
+      "title": "4 - Li Auto Inc. (0001791706) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:03:59-05:00"
+      "updated": "2026-12-17T08:38:54-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500129",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001999371-26-027811",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - CHAVEZ R. MARTIN (0001157983) (Reporting)",
+      "title": "485BXT - Tidal Trust IV (0002043390) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:03:59-05:00"
+      "updated": "2026-12-17T08:37:25-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001140361-26-048383",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001999371-26-027811",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Grossman Adam S (0001542517) (Reporting)",
+      "title": "485BXT - Tidal Trust IV (0002043390) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:01:08-05:00"
+      "updated": "2026-12-17T08:37:25-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001140361-26-048383",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002018979-26-000003",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - ADMA BIOLOGICS, INC. (0001368514) (Issuer)",
+      "title": "D - 42 North Private Holdings, Inc. (0002018979) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T21:01:08-05:00"
+      "updated": "2026-12-17T08:36:46-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0002029249-26-000002",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500410",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Exton Michael (0002029249) (Reporting)",
+      "title": "8-K - Alcoa Corp (0001675149) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:59:12-05:00"
+      "updated": "2026-12-17T08:36:39-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0002029249-26-000002",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001410368-26-132779",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - CalciMedica, Inc. (0001534133) (Issuer)",
+      "title": "NPORT-P - Wellington Global Multi-Strategy Fund (0002026275) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:59:12-05:00"
+      "updated": "2026-12-17T08:36:36-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0002029249-26-000001",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-130302",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "3 - Exton Michael (0002029249) (Reporting)",
+      "title": "8-K - SS Innovations International, Inc. (0001676163) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:58:25-05:00"
+      "updated": "2026-12-17T08:35:13-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0002029249-26-000001",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002168779-26-000002",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "3 - CalciMedica, Inc. (0001534133) (Issuer)",
+      "title": "D - Possa, LLC (0002168779) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:58:25-05:00"
+      "updated": "2026-12-17T08:34:54-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001654954-26-010611",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001175680-26-000047",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - UR-ENERGY INC (0001375205) (Issuer)",
+      "title": "8-K - CytoDyn Inc. (0001175680) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:57:50-05:00"
+      "updated": "2026-12-17T08:33:06-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001654954-26-010611",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001437749-26-040096",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - WALKER KATHY E (0001267135) (Reporting)",
+      "title": "8-K - BioCardia, Inc. (0000925741) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:57:50-05:00"
+      "updated": "2026-12-17T08:32:56-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001654954-26-010610",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-130300",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - UR-ENERGY INC (0001375205) (Issuer)",
+      "title": "8-K - Optimum Communications, Inc. (0001702780) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:57:43-05:00"
+      "updated": "2026-12-17T08:32:50-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001654954-26-010610",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0000723254-26-000052",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - HUBER GARY C (0001269312) (Reporting)",
+      "title": "8-K - CINTAS CORP (0000723254) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:57:43-05:00"
+      "updated": "2026-12-17T08:32:31-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "earnings_guidance"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "6-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001654954-26-010609",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-130301",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Parker Thomas H (0001401432) (Reporting)",
+      "title": "6-K - Alarum Technologies Ltd. (0001725332) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:57:34-05:00"
+      "updated": "2026-12-17T08:32:26-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "earnings_guidance"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "6-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001654954-26-010609",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001178913-26-005762",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - UR-ENERGY INC (0001375205) (Issuer)",
+      "title": "6-K - RedHill Biopharma Ltd. (0001553846) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:57:34-05:00"
+      "updated": "2026-12-17T08:32:05-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001654954-26-010608",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001878313-26-000109",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - PRESSEY JOHN PAUL (0002018879) (Reporting)",
+      "title": "4 - Guerrero Ramiro (0001913253) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:57:28-05:00"
+      "updated": "2026-12-17T08:31:59-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001654954-26-010608",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001878313-26-000109",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - UR-ENERGY INC (0001375205) (Issuer)",
+      "title": "4 - MAIA Biotechnology, Inc. (0001878313) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:57:28-05:00"
+      "updated": "2026-12-17T08:31:59-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001654954-26-010607",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0002075652-26-000001",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - RITCHIE DAVID A. (0002106036) (Reporting)",
+      "title": "D - Nowcasting.ai Inc. (0002075652) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:57:15-05:00"
+      "updated": "2026-12-17T08:31:29-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "earnings_guidance"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "6-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001654954-26-010607",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001062993-26-006590",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - UR-ENERGY INC (0001375205) (Issuer)",
+      "title": "6-K - SOL Strategies Inc. (0001846839) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:57:15-05:00"
+      "updated": "2026-12-17T08:31:29-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "earnings_guidance"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "6-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001654954-26-010606",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-130299",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - SCHIERMAN RYAN S. (0002017432) (Reporting)",
+      "title": "6-K - Alpha Tau Medical Ltd. (0001871321) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:57:06-05:00"
+      "updated": "2026-12-17T08:30:25-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "earnings_guidance"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "6-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001654954-26-010606",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001213900-26-130298",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - UR-ENERGY INC (0001375205) (Issuer)",
+      "title": "6-K - ICZOOM Group Inc. (0001854572) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:57:06-05:00"
+      "updated": "2026-12-17T08:30:25-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001654954-26-010605",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500402",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - HILL HEATH A. (0001502181) (Reporting)",
+      "title": "8-K - PYXUS INTERNATIONAL, INC. (0000939930) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:57:00-05:00"
+      "updated": "2026-12-17T08:30:09-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "mergers_acquisitions",
+        "legal_litigation",
+        "management_hiring_firing",
+        "patents_ip",
+        "research_developments",
+        "government_contracts",
+        "earnings_guidance",
+        "financing_capital"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "8-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001654954-26-010605",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500401",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - UR-ENERGY INC (0001375205) (Issuer)",
+      "title": "8-K - SYNOPSYS INC (0000883241) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:57:00-05:00"
+      "updated": "2026-12-17T08:30:06-05:00"
     },
     {
-      "candidate_categories": [],
+      "candidate_categories": [
+        "earnings_guidance"
+      ],
       "event_confirmed": false,
-      "form": null,
+      "form": "6-K",
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001654954-26-010604",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001493152-26-057135",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Gili Matthew David (0002048705) (Reporting)",
+      "title": "6-K - Zoar Ltd (0002078148) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:56:53-05:00"
+      "updated": "2026-12-17T08:30:05-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001654954-26-010604",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500395",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - UR-ENERGY INC (0001375205) (Issuer)",
+      "title": "ARS - Dolby Laboratories, Inc. (0001308547) (Filer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:56:53-05:00"
+      "updated": "2026-12-17T08:27:15-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001520262-26-000139",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500394",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Cooke Shane (0001524823) (Reporting)",
+      "title": "4 - Tamari Shahar (0001964142) (Reporting)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:56:49-05:00"
+      "updated": "2026-12-17T08:26:50-05:00"
     },
     {
       "candidate_categories": [],
       "event_confirmed": false,
       "form": null,
       "source": "SEC_CURRENT_FILINGS",
-      "source_id": "urn:tag:sec.gov,2008:accession-number=0001520262-26-000139",
+      "source_id": "urn:tag:sec.gov,2008:accession-number=0001193125-26-500394",
       "status": "FORM_ONLY_UNVERIFIED",
-      "title": "4 - Alkermes plc. (0001520262) (Issuer)",
+      "title": "4 - Global-E Online Ltd. (0001835963) (Issuer)",
       "trade_eligible": false,
-      "updated": "2026-12-16T20:56:49-05:00"
+      "updated": "2026-12-17T08:26:50-05:00"
     }
   ],
   "feed_entries": 100,
   "new_filings": 100,
   "seen_ids": [
+    "urn:tag:sec.gov,2008:accession-number=0001137360-26-001136",
+    "urn:tag:sec.gov,2008:accession-number=0001137360-26-001135",
+    "urn:tag:sec.gov,2008:accession-number=0001193125-26-500457",
+    "urn:tag:sec.gov,2008:accession-number=0002159541-26-000051",
+    "urn:tag:sec.gov,2008:accession-number=0002105471-26-000011",
+    "urn:tag:sec.gov,2008:accession-number=0001999371-26-027816",
+    "urn:tag:sec.gov,2008:accession-number=0002049796-26-000001",
+    "urn:tag:sec.gov,2008:accession-number=0001193125-26-500446",
+    "urn:tag:sec.gov,2008:accession-number=0001172661-26-005500",
+    "urn:tag:sec.gov,2008:accession-number=0001999371-26-027815",
+    "urn:tag:sec.gov,2008:accession-number=0001193125-26-500444",
+    "urn:tag:sec.gov,2008:accession-number=0001172661-26-005499",
+    "urn:tag:sec.gov,2008:accession-number=0001216194-26-000008",
+    "urn:tag:sec.gov,2008:accession-number=0002158981-26-000001",
+    "urn:tag:sec.gov,2008:accession-number=0002003089-26-000001",
+    "urn:tag:sec.gov,2008:accession-number=0002170699-26-000001",
+    "urn:tag:sec.gov,2008:accession-number=0001292814-26-005574",
+    "urn:tag:sec.gov,2008:accession-number=0000902664-26-004874",
+    "urn:tag:sec.gov,2008:accession-number=0001062993-26-006594",
+    "urn:tag:sec.gov,2008:accession-number=0001104659-26-138118",
+    "urn:tag:sec.gov,2008:accession-number=0001829126-26-013531",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079978",
+    "urn:tag:sec.gov,2008:accession-number=0001493152-26-057142",
+    "urn:tag:sec.gov,2008:accession-number=0002169720-26-000001",
+    "urn:tag:sec.gov,2008:accession-number=0000950103-26-019385",
+    "urn:tag:sec.gov,2008:accession-number=0001104659-26-138117",
+    "urn:tag:sec.gov,2008:accession-number=0002081111-26-000223",
+    "urn:tag:sec.gov,2008:accession-number=0001140361-26-048431",
+    "urn:tag:sec.gov,2008:accession-number=0001213900-26-130305",
+    "urn:tag:sec.gov,2008:accession-number=0001437749-26-040098",
+    "urn:tag:sec.gov,2008:accession-number=0001193125-26-500431",
+    "urn:tag:sec.gov,2008:accession-number=0000933691-26-000570",
+    "urn:tag:sec.gov,2008:accession-number=0001918704-26-039465",
+    "urn:tag:sec.gov,2008:accession-number=0001140361-26-048428",
+    "urn:tag:sec.gov,2008:accession-number=0001493152-26-057141",
+    "urn:tag:sec.gov,2008:accession-number=0001193125-26-500423",
+    "urn:tag:sec.gov,2008:accession-number=0001493152-26-057140",
+    "urn:tag:sec.gov,2008:accession-number=0000933267-26-000105",
+    "urn:tag:sec.gov,2008:accession-number=0001493152-26-057139",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079977",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079976",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079975",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079974",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079973",
+    "urn:tag:sec.gov,2008:accession-number=0002156917-26-000001",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079972",
+    "urn:tag:sec.gov,2008:accession-number=0001444157-26-000034",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079971",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079970",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079969",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079968",
+    "urn:tag:sec.gov,2008:accession-number=0001628280-26-079967",
+    "urn:tag:sec.gov,2008:accession-number=0001062993-26-006592",
+    "urn:tag:sec.gov,2008:accession-number=0001104659-26-138113",
+    "urn:tag:sec.gov,2008:accession-number=0001999371-26-027811",
+    "urn:tag:sec.gov,2008:accession-number=0002018979-26-000003",
+    "urn:tag:sec.gov,2008:accession-number=0001193125-26-500410",
+    "urn:tag:sec.gov,2008:accession-number=0001410368-26-132779",
+    "urn:tag:sec.gov,2008:accession-number=0001213900-26-130302",
+    "urn:tag:sec.gov,2008:accession-number=0002168779-26-000002",
+    "urn:tag:sec.gov,2008:accession-number=0001175680-26-000047",
+    "urn:tag:sec.gov,2008:accession-number=0001437749-26-040096",
+    "urn:tag:sec.gov,2008:accession-number=0001213900-26-130300",
+    "urn:tag:sec.gov,2008:accession-number=0000723254-26-000052",
+    "urn:tag:sec.gov,2008:accession-number=0001213900-26-130301",
+    "urn:tag:sec.gov,2008:accession-number=0001178913-26-005762",
+    "urn:tag:sec.gov,2008:accession-number=0001878313-26-000109",
+    "urn:tag:sec.gov,2008:accession-number=0002075652-26-000001",
+    "urn:tag:sec.gov,2008:accession-number=0001062993-26-006590",
+    "urn:tag:sec.gov,2008:accession-number=0001213900-26-130299",
+    "urn:tag:sec.gov,2008:accession-number=0001213900-26-130298",
+    "urn:tag:sec.gov,2008:accession-number=0001193125-26-500402",
+    "urn:tag:sec.gov,2008:accession-number=0001193125-26-500401",
+    "urn:tag:sec.gov,2008:accession-number=0001493152-26-057135",
+    "urn:tag:sec.gov,2008:accession-number=0001193125-26-500395",
+    "urn:tag:sec.gov,2008:accession-number=0001193125-26-500394",
     "urn:tag:sec.gov,2008:accession-number=0001193125-26-500203",
     "urn:tag:sec.gov,2008:accession-number=0001628280-26-079901",
     "urn:tag:sec.gov,2008:accession-number=0001193125-26-500196",
