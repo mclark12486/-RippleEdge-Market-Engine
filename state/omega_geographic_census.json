@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-16T18:55:59.881414+00:00",
+  "checked_at": "2026-12-17T00:56:11.071274+00:00",
   "company_relationships_verified": 0,
-  "configured_companies": 10347,
+  "configured_companies": 10343,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.008118295158016816,
-  "configured_pair_success_coverage": 0.00024161592732192905,
-  "configured_pairs": 20694,
-  "cursor": 924,
+  "configured_pair_attempt_coverage": 0.008218118534274389,
+  "configured_pair_success_coverage": 0.00024170936865512907,
+  "configured_pairs": 20686,
+  "cursor": 936,
   "failed_or_skipped_pairs_to_retry": [
-    "ALMMF|chicago_building_permits",
-    "ALMMF|nyc_dob_permits",
-    "ALMP|chicago_building_permits",
-    "ALMP|nyc_dob_permits",
-    "ALMR|chicago_building_permits",
-    "ALMR|nyc_dob_permits",
-    "ALMS|chicago_building_permits",
-    "ALMS|nyc_dob_permits",
-    "ALMU|chicago_building_permits",
-    "ALMU|nyc_dob_permits",
-    "ALNT|chicago_building_permits",
-    "ALNT|nyc_dob_permits"
+    "ALNY|chicago_building_permits",
+    "ALNY|nyc_dob_permits",
+    "ALOIS|chicago_building_permits",
+    "ALOIS|nyc_dob_permits",
+    "ALOV|chicago_building_permits",
+    "ALOV|nyc_dob_permits",
+    "ALOVU|chicago_building_permits",
+    "ALOVU|nyc_dob_permits",
+    "ALOVW|chicago_building_permits",
+    "ALOVW|nyc_dob_permits",
+    "ALOY|chicago_building_permits",
+    "ALOY|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -189,6 +189,8 @@
     "ALL|nyc_dob_permits": "2026-12-15T17:03:59.849883+00:00",
     "ALMMF|chicago_building_permits": "2026-12-16T18:55:59.881414+00:00",
     "ALMMF|nyc_dob_permits": "2026-12-16T18:55:59.881414+00:00",
+    "ALNY|chicago_building_permits": "2026-12-17T00:56:11.071274+00:00",
+    "ALNY|nyc_dob_permits": "2026-12-17T00:56:11.071274+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -204,7 +206,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "ALUMINUM CORP OF CHINA LTD",
+      "company": "ALNYLAM PHARMACEUTICALS, INC.",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -212,11 +214,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ALMMF",
+      "symbol": "ALNY",
       "trade_eligible": false
     },
     {
-      "company": "ALUMINUM CORP OF CHINA LTD",
+      "company": "ALNYLAM PHARMACEUTICALS, INC.",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -224,67 +226,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ALMMF",
+      "symbol": "ALNY",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALMP",
+      "symbol": "ALOIS",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALMP",
+      "symbol": "ALOIS",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALMR",
+      "symbol": "ALOV",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALMR",
+      "symbol": "ALOV",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALMS",
+      "symbol": "ALOVU",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALMS",
+      "symbol": "ALOVU",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALMU",
+      "symbol": "ALOVW",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALMU",
+      "symbol": "ALOVW",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALNT",
+      "symbol": "ALOY",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALNT",
+      "symbol": "ALOY",
       "trade_eligible": false
     }
   ],
@@ -292,5 +294,5 @@
   "successful_pairs_ever": 5,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 168
+  "unique_pairs_attempted": 170
 }
