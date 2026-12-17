@@ -1,0 +1,30 @@
+{
+  "run_id": "20261217T003805657994Z",
+  "parent_run_id": "20261216T183459156389Z",
+  "attempted": 150,
+  "research_rows_appended": 148,
+  "primary_xbrl_retrieved": 110,
+  "funds_deferred_no_primary": 38,
+  "failed": 2,
+  "errors": [
+    {
+      "symbol": "WIA",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "symbol": "WIW",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "analysis_rows_before": 12157,
+  "analysis_rows_after": 12307,
+  "refresh_interval_days": 30,
+  "queue_policy": "new_issuers_first_then_stale_company_records; append_only",
+  "completed_equity_valuations": 0,
+  "verified_positive_catalysts": 0,
+  "coverage_denominator": 13332,
+  "run_primary_xbrl_fraction_of_universe_pct": 0.8251,
+  "status": "PARTIAL_ANALYSIS",
+  "sqlite_integrity": "ok",
+  "db_sha256": "132185f011178ddbb82bc6fb5538225a3fa7b69c9566549306466028176c818b"
+}
