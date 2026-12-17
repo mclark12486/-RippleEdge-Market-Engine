@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-17T19:21:48.813534+00:00",
+  "checked_at": "2026-12-17T23:05:03.539643+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 10343,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.008508169776660543,
+  "configured_pair_attempt_coverage": 0.008604853524122595,
   "configured_pair_success_coverage": 0.00024170936865512907,
   "configured_pairs": 20686,
-  "cursor": 972,
+  "cursor": 984,
   "failed_or_skipped_pairs_to_retry": [
-    "ALSN|chicago_building_permits",
-    "ALSN|nyc_dob_permits",
-    "ALSTF|chicago_building_permits",
-    "ALSTF|nyc_dob_permits",
-    "ALSUF|chicago_building_permits",
-    "ALSUF|nyc_dob_permits",
-    "ALSWF|chicago_building_permits",
-    "ALSWF|nyc_dob_permits",
-    "ALT|chicago_building_permits",
-    "ALT|nyc_dob_permits",
-    "ALTG|chicago_building_permits",
-    "ALTG|nyc_dob_permits"
+    "ALTG-PA|chicago_building_permits",
+    "ALTG-PA|nyc_dob_permits",
+    "ALTI|chicago_building_permits",
+    "ALTI|nyc_dob_permits",
+    "ALTO|chicago_building_permits",
+    "ALTO|nyc_dob_permits",
+    "ALTUF|chicago_building_permits",
+    "ALTUF|nyc_dob_permits",
+    "ALTX|chicago_building_permits",
+    "ALTX|nyc_dob_permits",
+    "ALUB|chicago_building_permits",
+    "ALUB|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -197,6 +197,8 @@
     "ALP|nyc_dob_permits": "2026-12-17T07:16:04.777903+00:00",
     "ALSN|chicago_building_permits": "2026-12-17T19:21:48.813534+00:00",
     "ALSN|nyc_dob_permits": "2026-12-17T19:21:48.813534+00:00",
+    "ALTG-PA|chicago_building_permits": "2026-12-17T23:05:03.539643+00:00",
+    "ALTG-PA|nyc_dob_permits": "2026-12-17T23:05:03.539643+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -212,7 +214,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "Allison Transmission Holdings Inc",
+      "company": "ALTA EQUIPMENT GROUP INC.",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -220,11 +222,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ALSN",
+      "symbol": "ALTG-PA",
       "trade_eligible": false
     },
     {
-      "company": "Allison Transmission Holdings Inc",
+      "company": "ALTA EQUIPMENT GROUP INC.",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -232,67 +234,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ALSN",
+      "symbol": "ALTG-PA",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALSTF",
+      "symbol": "ALTI",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALSTF",
+      "symbol": "ALTI",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALSUF",
+      "symbol": "ALTO",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALSUF",
+      "symbol": "ALTO",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALSWF",
+      "symbol": "ALTUF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALSWF",
+      "symbol": "ALTUF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALT",
+      "symbol": "ALTX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALT",
+      "symbol": "ALTX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALTG",
+      "symbol": "ALUB",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALTG",
+      "symbol": "ALUB",
       "trade_eligible": false
     }
   ],
@@ -300,5 +302,5 @@
   "successful_pairs_ever": 5,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 176
+  "unique_pairs_attempted": 178
 }
