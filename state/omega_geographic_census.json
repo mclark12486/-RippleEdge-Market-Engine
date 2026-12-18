@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-18T02:17:23.731298+00:00",
+  "checked_at": "2026-12-18T08:47:58.788755+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 10343,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.008701537271584646,
+  "configured_pair_attempt_coverage": 0.008798221019046698,
   "configured_pair_success_coverage": 0.00024170936865512907,
   "configured_pairs": 20686,
-  "cursor": 996,
+  "cursor": 1008,
   "failed_or_skipped_pairs_to_retry": [
-    "ALUB-UN|chicago_building_permits",
-    "ALUB-UN|nyc_dob_permits",
-    "ALUB-WT|chicago_building_permits",
-    "ALUB-WT|nyc_dob_permits",
-    "ALV|chicago_building_permits",
-    "ALV|nyc_dob_permits",
-    "ALVO|chicago_building_permits",
-    "ALVO|nyc_dob_permits",
-    "ALVOW|chicago_building_permits",
-    "ALVOW|nyc_dob_permits",
-    "ALX|chicago_building_permits",
-    "ALX|nyc_dob_permits"
+    "ALXMF|chicago_building_permits",
+    "ALXMF|nyc_dob_permits",
+    "ALXO|chicago_building_permits",
+    "ALXO|nyc_dob_permits",
+    "ALYAF|chicago_building_permits",
+    "ALYAF|nyc_dob_permits",
+    "ALZN|chicago_building_permits",
+    "ALZN|nyc_dob_permits",
+    "ALZZ|chicago_building_permits",
+    "ALZZ|nyc_dob_permits",
+    "AM|chicago_building_permits",
+    "AM|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -201,6 +201,8 @@
     "ALTG-PA|nyc_dob_permits": "2026-12-17T23:05:03.539643+00:00",
     "ALUB-UN|chicago_building_permits": "2026-12-18T02:17:23.731298+00:00",
     "ALUB-UN|nyc_dob_permits": "2026-12-18T02:17:23.731298+00:00",
+    "ALXMF|chicago_building_permits": "2026-12-18T08:47:58.788755+00:00",
+    "ALXMF|nyc_dob_permits": "2026-12-18T08:47:58.788755+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -216,7 +218,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "Alussa Energy Acquisition Corp. II",
+      "company": "Alex Metals Corp.",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -224,11 +226,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ALUB-UN",
+      "symbol": "ALXMF",
       "trade_eligible": false
     },
     {
-      "company": "Alussa Energy Acquisition Corp. II",
+      "company": "Alex Metals Corp.",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -236,67 +238,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ALUB-UN",
+      "symbol": "ALXMF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALUB-WT",
+      "symbol": "ALXO",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALUB-WT",
+      "symbol": "ALXO",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALV",
+      "symbol": "ALYAF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALV",
+      "symbol": "ALYAF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALVO",
+      "symbol": "ALZN",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALVO",
+      "symbol": "ALZN",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALVOW",
+      "symbol": "ALZZ",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALVOW",
+      "symbol": "ALZZ",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALX",
+      "symbol": "AM",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ALX",
+      "symbol": "AM",
       "trade_eligible": false
     }
   ],
@@ -304,5 +306,5 @@
   "successful_pairs_ever": 5,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 180
+  "unique_pairs_attempted": 182
 }
