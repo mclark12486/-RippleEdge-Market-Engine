@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-19T05:06:13.560191+00:00",
+  "checked_at": "2026-12-19T10:45:17.706713+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 10330,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.009196515004840271,
+  "configured_pair_attempt_coverage": 0.009293320425943852,
   "configured_pair_success_coverage": 0.0002420135527589545,
   "configured_pairs": 20660,
-  "cursor": 1056,
+  "cursor": 1068,
   "failed_or_skipped_pairs_to_retry": [
-    "AMJB|chicago_building_permits",
-    "AMJB|nyc_dob_permits",
-    "AMKR|chicago_building_permits",
-    "AMKR|nyc_dob_permits",
-    "AMLIF|chicago_building_permits",
-    "AMLIF|nyc_dob_permits",
-    "AMLM|chicago_building_permits",
-    "AMLM|nyc_dob_permits",
-    "AMLX|chicago_building_permits",
-    "AMLX|nyc_dob_permits",
-    "AMN|chicago_building_permits",
-    "AMN|nyc_dob_permits"
+    "AMOD|chicago_building_permits",
+    "AMOD|nyc_dob_permits",
+    "AMODW|chicago_building_permits",
+    "AMODW|nyc_dob_permits",
+    "AMP|chicago_building_permits",
+    "AMP|nyc_dob_permits",
+    "AMPG|chicago_building_permits",
+    "AMPG|nyc_dob_permits",
+    "AMPH|chicago_building_permits",
+    "AMPH|nyc_dob_permits",
+    "AMPL|chicago_building_permits",
+    "AMPL|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -211,6 +211,8 @@
     "AMCCF|nyc_dob_permits": "2026-12-18T23:54:46.682583+00:00",
     "AMJB|chicago_building_permits": "2026-12-19T05:06:13.560191+00:00",
     "AMJB|nyc_dob_permits": "2026-12-19T05:06:13.560191+00:00",
+    "AMOD|chicago_building_permits": "2026-12-19T10:45:17.706713+00:00",
+    "AMOD|nyc_dob_permits": "2026-12-19T10:45:17.706713+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -226,7 +228,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "JPMORGAN CHASE & CO",
+      "company": "ALPHA MODUS HOLDINGS, INC.",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -234,11 +236,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AMJB",
+      "symbol": "AMOD",
       "trade_eligible": false
     },
     {
-      "company": "JPMORGAN CHASE & CO",
+      "company": "ALPHA MODUS HOLDINGS, INC.",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -246,67 +248,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AMJB",
+      "symbol": "AMOD",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AMKR",
+      "symbol": "AMODW",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AMKR",
+      "symbol": "AMODW",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AMLIF",
+      "symbol": "AMP",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AMLIF",
+      "symbol": "AMP",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AMLM",
+      "symbol": "AMPG",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AMLM",
+      "symbol": "AMPG",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AMLX",
+      "symbol": "AMPH",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AMLX",
+      "symbol": "AMPH",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AMN",
+      "symbol": "AMPL",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AMN",
+      "symbol": "AMPL",
       "trade_eligible": false
     }
   ],
@@ -314,5 +316,5 @@
   "successful_pairs_ever": 5,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 190
+  "unique_pairs_attempted": 192
 }
