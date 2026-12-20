@@ -1,14 +1,16 @@
 {
-  "checked_at": "2026-12-19T23:08:30.811349+00:00",
+  "checked_at": "2026-12-20T01:58:29.128789+00:00",
   "sources": {
     "chicago_building_permits": {
-      "status": "COUNT_FAILED",
-      "error": "HTTPError:HTTP Error 503: Service Temporarily Unavailable",
+      "status": "COUNT_OK",
+      "reported_rows": 855844,
+      "snapshot_consistent": false,
       "historical_completeness_verified": false
     },
     "nyc_dob_permits": {
-      "status": "COUNT_FAILED",
-      "error": "HTTPError:HTTP Error 503: Service Temporarily Unavailable",
+      "status": "COUNT_OK",
+      "reported_rows": 3991869,
+      "snapshot_consistent": false,
       "historical_completeness_verified": false
     }
   },
