@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-19T22:59:50.569778+00:00",
+  "checked_at": "2026-12-20T08:05:32.872142+00:00",
   "sources": {
     "chicago_building_permits": {
-      "status": "API_READ_FAILED",
-      "error": "HTTPError:HTTP Error 503: Service Temporarily Unavailable",
+      "status": "API_READ_OK",
+      "sample_rows": 1,
       "company_search_verified": false
     },
     "nyc_dob_permits": {
-      "status": "API_READ_FAILED",
-      "error": "HTTPError:HTTP Error 503: Service Temporarily Unavailable",
+      "status": "API_READ_OK",
+      "sample_rows": 1,
       "company_search_verified": false
     }
   }
