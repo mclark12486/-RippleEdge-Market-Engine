@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-20T14:31:02.396664+00:00",
+  "checked_at": "2026-12-20T18:50:43.615699+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 10330,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.009874152952565343,
+  "configured_pair_attempt_coverage": 0.009970958373668926,
   "configured_pair_success_coverage": 0.0002420135527589545,
   "configured_pairs": 20660,
-  "cursor": 1140,
+  "cursor": 1152,
   "failed_or_skipped_pairs_to_retry": [
-    "AMZN|chicago_building_permits",
-    "AMZN|nyc_dob_permits",
-    "AN|chicago_building_permits",
-    "AN|nyc_dob_permits",
-    "ANAB|chicago_building_permits",
-    "ANAB|nyc_dob_permits",
-    "ANDE|chicago_building_permits",
-    "ANDE|nyc_dob_permits",
-    "ANDG|chicago_building_permits",
-    "ANDG|nyc_dob_permits",
-    "ANET|chicago_building_permits",
-    "ANET|nyc_dob_permits"
+    "ANF|chicago_building_permits",
+    "ANF|nyc_dob_permits",
+    "ANG-PD|chicago_building_permits",
+    "ANG-PD|nyc_dob_permits",
+    "ANGH|chicago_building_permits",
+    "ANGH|nyc_dob_permits",
+    "ANGHW|chicago_building_permits",
+    "ANGHW|nyc_dob_permits",
+    "ANGI|chicago_building_permits",
+    "ANGI|nyc_dob_permits",
+    "ANGO|chicago_building_permits",
+    "ANGO|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -225,6 +225,8 @@
     "AMVOY|nyc_dob_permits": "2026-12-20T08:06:02.455193+00:00",
     "AMZN|chicago_building_permits": "2026-12-20T14:31:02.396664+00:00",
     "AMZN|nyc_dob_permits": "2026-12-20T14:31:02.396664+00:00",
+    "ANF|chicago_building_permits": "2026-12-20T18:50:43.615699+00:00",
+    "ANF|nyc_dob_permits": "2026-12-20T18:50:43.615699+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -240,7 +242,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "AMAZON COM INC",
+      "company": "ABERCROMBIE & FITCH CO /DE/",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -248,11 +250,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AMZN",
+      "symbol": "ANF",
       "trade_eligible": false
     },
     {
-      "company": "AMAZON COM INC",
+      "company": "ABERCROMBIE & FITCH CO /DE/",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -260,67 +262,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AMZN",
+      "symbol": "ANF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AN",
+      "symbol": "ANG-PD",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AN",
+      "symbol": "ANG-PD",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANAB",
+      "symbol": "ANGH",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANAB",
+      "symbol": "ANGH",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANDE",
+      "symbol": "ANGHW",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANDE",
+      "symbol": "ANGHW",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANDG",
+      "symbol": "ANGI",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANDG",
+      "symbol": "ANGI",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANET",
+      "symbol": "ANGO",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANET",
+      "symbol": "ANGO",
       "trade_eligible": false
     }
   ],
@@ -328,5 +330,5 @@
   "successful_pairs_ever": 5,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 204
+  "unique_pairs_attempted": 206
 }
