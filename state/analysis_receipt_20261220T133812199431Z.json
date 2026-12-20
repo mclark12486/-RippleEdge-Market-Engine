@@ -1,0 +1,21 @@
+{
+  "run_id": "20261220T133812199431Z",
+  "parent_run_id": "20261220T065216845112Z",
+  "attempted": 150,
+  "research_rows_appended": 150,
+  "primary_xbrl_retrieved": 150,
+  "funds_deferred_no_primary": 0,
+  "failed": 0,
+  "errors": [],
+  "analysis_rows_before": 14557,
+  "analysis_rows_after": 14707,
+  "refresh_interval_days": 30,
+  "queue_policy": "new_issuers_first_then_stale_company_records; append_only",
+  "completed_equity_valuations": 0,
+  "verified_positive_catalysts": 0,
+  "coverage_denominator": 13332,
+  "run_primary_xbrl_fraction_of_universe_pct": 1.1251,
+  "status": "PARTIAL_ANALYSIS",
+  "sqlite_integrity": "ok",
+  "db_sha256": "4d2aac4ed8956ce5bd8124ff6cbc7dd217ad0e9fb9ccb25ecd5d05e0a8a37d05"
+}
