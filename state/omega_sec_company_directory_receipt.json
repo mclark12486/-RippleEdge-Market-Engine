@@ -1,6 +1,6 @@
 {
   "source": "https://www.sec.gov/files/company_tickers.json",
-  "retrieved_at": "2026-12-20T08:05:32.799905+00:00",
+  "retrieved_at": "2026-12-21T01:33:26.486587+00:00",
   "registrants_with_tickers": 10331,
   "rejected_records": 0,
   "scope": "SEC tickers; not verified US-listed common-equity universe, not subsidiaries or all securities",
