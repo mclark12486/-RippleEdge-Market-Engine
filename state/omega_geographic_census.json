@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-21T01:33:57.784937+00:00",
+  "checked_at": "2026-12-21T07:54:54.326725+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 10330,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.01016456921587609,
+  "configured_pair_attempt_coverage": 0.01026137463697967,
   "configured_pair_success_coverage": 0.0002420135527589545,
   "configured_pairs": 20660,
-  "cursor": 1176,
+  "cursor": 1188,
   "failed_or_skipped_pairs_to_retry": [
-    "ANL|chicago_building_permits",
-    "ANL|nyc_dob_permits",
-    "ANNA|chicago_building_permits",
-    "ANNA|nyc_dob_permits",
-    "ANNAW|chicago_building_permits",
-    "ANNAW|nyc_dob_permits",
-    "ANNSF|chicago_building_permits",
-    "ANNSF|nyc_dob_permits",
-    "ANNX|chicago_building_permits",
-    "ANNX|nyc_dob_permits",
-    "ANPA|chicago_building_permits",
-    "ANPA|nyc_dob_permits"
+    "ANPCF|chicago_building_permits",
+    "ANPCF|nyc_dob_permits",
+    "ANRO|chicago_building_permits",
+    "ANRO|nyc_dob_permits",
+    "ANT|chicago_building_permits",
+    "ANT|nyc_dob_permits",
+    "ANTA|chicago_building_permits",
+    "ANTA|nyc_dob_permits",
+    "ANTX|chicago_building_permits",
+    "ANTX|nyc_dob_permits",
+    "ANVI|chicago_building_permits",
+    "ANVI|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -231,6 +231,8 @@
     "ANGX|nyc_dob_permits": "2026-12-20T22:21:24.663763+00:00",
     "ANL|chicago_building_permits": "2026-12-21T01:33:57.784937+00:00",
     "ANL|nyc_dob_permits": "2026-12-21T01:33:57.784937+00:00",
+    "ANPCF|chicago_building_permits": "2026-12-21T07:54:54.326725+00:00",
+    "ANPCF|nyc_dob_permits": "2026-12-21T07:54:54.326725+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -246,7 +248,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "Adlai Nortye Group Ltd.",
+      "company": "ANGLE plc",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -254,11 +256,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ANL",
+      "symbol": "ANPCF",
       "trade_eligible": false
     },
     {
-      "company": "Adlai Nortye Group Ltd.",
+      "company": "ANGLE plc",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -266,67 +268,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ANL",
+      "symbol": "ANPCF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANNA",
+      "symbol": "ANRO",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANNA",
+      "symbol": "ANRO",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANNAW",
+      "symbol": "ANT",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANNAW",
+      "symbol": "ANT",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANNSF",
+      "symbol": "ANTA",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANNSF",
+      "symbol": "ANTA",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANNX",
+      "symbol": "ANTX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANNX",
+      "symbol": "ANTX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANPA",
+      "symbol": "ANVI",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ANPA",
+      "symbol": "ANVI",
       "trade_eligible": false
     }
   ],
@@ -334,5 +336,5 @@
   "successful_pairs_ever": 5,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 210
+  "unique_pairs_attempted": 212
 }
