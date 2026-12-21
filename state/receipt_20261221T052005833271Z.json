@@ -1,0 +1,16 @@
+{
+  "run_id": "20261221T052005833271Z",
+  "started": "2026-12-21T05:20:05.833251+00:00",
+  "ended": "2026-12-21T05:54:27.167326+00:00",
+  "universe_source": "https://www.sec.gov/files/company_tickers.json",
+  "universe_count": 7938,
+  "checked": 7938,
+  "failed": 0,
+  "unchecked": 0,
+  "new_filing_records": 4046901,
+  "coverage_pct": 100.0,
+  "coverage_scope": "SEC CIK submissions only",
+  "full_market_hourly_coverage": "BLOCKED",
+  "database_sha256": "4c1602d550d4a41646c25d139878ea9e23ba09fcdb0169e5a8fad66424496032",
+  "integrity_check": "ok"
+}
