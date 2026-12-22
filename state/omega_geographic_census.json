@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-21T17:53:53.940693+00:00",
+  "checked_at": "2026-12-22T00:30:43.682204+00:00",
   "company_relationships_verified": 0,
-  "configured_companies": 10330,
+  "configured_companies": 10313,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.010358180058083253,
-  "configured_pair_success_coverage": 0.0002420135527589545,
-  "configured_pairs": 20660,
-  "cursor": 1200,
+  "configured_pair_attempt_coverage": 0.010472219528750121,
+  "configured_pair_success_coverage": 0.00024241248909143799,
+  "configured_pairs": 20626,
+  "cursor": 1212,
   "failed_or_skipped_pairs_to_retry": [
-    "ANVS|chicago_building_permits",
-    "ANVS|nyc_dob_permits",
-    "AOAO|chicago_building_permits",
-    "AOAO|nyc_dob_permits",
-    "AOD|chicago_building_permits",
-    "AOD|nyc_dob_permits",
-    "AOMC|chicago_building_permits",
-    "AOMC|nyc_dob_permits",
-    "AOMD|chicago_building_permits",
-    "AOMD|nyc_dob_permits",
-    "AOMFF|chicago_building_permits",
-    "AOMFF|nyc_dob_permits"
+    "AOMR|chicago_building_permits",
+    "AOMR|nyc_dob_permits",
+    "AON|chicago_building_permits",
+    "AON|nyc_dob_permits",
+    "AORT|chicago_building_permits",
+    "AORT|nyc_dob_permits",
+    "AOS|chicago_building_permits",
+    "AOS|nyc_dob_permits",
+    "AOSL|chicago_building_permits",
+    "AOSL|nyc_dob_permits",
+    "AOUT|chicago_building_permits",
+    "AOUT|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -235,6 +235,8 @@
     "ANPCF|nyc_dob_permits": "2026-12-21T07:54:54.326725+00:00",
     "ANVS|chicago_building_permits": "2026-12-21T17:53:53.940693+00:00",
     "ANVS|nyc_dob_permits": "2026-12-21T17:53:53.940693+00:00",
+    "AOMR|chicago_building_permits": "2026-12-22T00:30:43.682204+00:00",
+    "AOMR|nyc_dob_permits": "2026-12-22T00:30:43.682204+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -250,7 +252,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "Annovis Bio, Inc.",
+      "company": "Angel Oak Mortgage REIT, Inc.",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -258,11 +260,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ANVS",
+      "symbol": "AOMR",
       "trade_eligible": false
     },
     {
-      "company": "Annovis Bio, Inc.",
+      "company": "Angel Oak Mortgage REIT, Inc.",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -270,67 +272,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ANVS",
+      "symbol": "AOMR",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AOAO",
+      "symbol": "AON",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AOAO",
+      "symbol": "AON",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AOD",
+      "symbol": "AORT",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AOD",
+      "symbol": "AORT",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AOMC",
+      "symbol": "AOS",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AOMC",
+      "symbol": "AOS",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AOMD",
+      "symbol": "AOSL",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AOMD",
+      "symbol": "AOSL",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AOMFF",
+      "symbol": "AOUT",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AOMFF",
+      "symbol": "AOUT",
       "trade_eligible": false
     }
   ],
@@ -338,5 +340,5 @@
   "successful_pairs_ever": 5,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 214
+  "unique_pairs_attempted": 216
 }
