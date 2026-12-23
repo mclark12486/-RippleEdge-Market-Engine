@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-23T01:23:00.274000+00:00",
+  "checked_at": "2026-12-23T07:51:23.632146+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 10313,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.010860079511296422,
+  "configured_pair_attempt_coverage": 0.010957044506932996,
   "configured_pair_success_coverage": 0.00024241248909143799,
   "configured_pairs": 20626,
-  "cursor": 1260,
+  "cursor": 1272,
   "failed_or_skipped_pairs_to_retry": [
-    "APGOF|chicago_building_permits",
-    "APGOF|nyc_dob_permits",
-    "APH|chicago_building_permits",
-    "APH|nyc_dob_permits",
-    "APHD|chicago_building_permits",
-    "APHD|nyc_dob_permits",
-    "APHP|chicago_building_permits",
-    "APHP|nyc_dob_permits",
-    "API|chicago_building_permits",
-    "API|nyc_dob_permits",
-    "APLD|chicago_building_permits",
-    "APLD|nyc_dob_permits"
+    "APLE|chicago_building_permits",
+    "APLE|nyc_dob_permits",
+    "APLM|chicago_building_permits",
+    "APLM|nyc_dob_permits",
+    "APLMW|chicago_building_permits",
+    "APLMW|nyc_dob_permits",
+    "APLR|chicago_building_permits",
+    "APLR|nyc_dob_permits",
+    "APMC|chicago_building_permits",
+    "APMC|nyc_dob_permits",
+    "APMCF|chicago_building_permits",
+    "APMCF|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -245,6 +245,8 @@
     "APCX|nyc_dob_permits": "2026-12-22T20:51:04.689735+00:00",
     "APGOF|chicago_building_permits": "2026-12-23T01:23:00.274000+00:00",
     "APGOF|nyc_dob_permits": "2026-12-23T01:23:00.274000+00:00",
+    "APLE|chicago_building_permits": "2026-12-23T07:51:23.632146+00:00",
+    "APLE|nyc_dob_permits": "2026-12-23T07:51:23.632146+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -260,7 +262,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "Apollo Silver Corp",
+      "company": "Apple Hospitality REIT, Inc.",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -268,11 +270,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "APGOF",
+      "symbol": "APLE",
       "trade_eligible": false
     },
     {
-      "company": "Apollo Silver Corp",
+      "company": "Apple Hospitality REIT, Inc.",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -280,67 +282,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "APGOF",
+      "symbol": "APLE",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "APH",
+      "symbol": "APLM",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "APH",
+      "symbol": "APLM",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "APHD",
+      "symbol": "APLMW",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "APHD",
+      "symbol": "APLMW",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "APHP",
+      "symbol": "APLR",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "APHP",
+      "symbol": "APLR",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "API",
+      "symbol": "APMC",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "API",
+      "symbol": "APMC",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "APLD",
+      "symbol": "APMCF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "APLD",
+      "symbol": "APMCF",
       "trade_eligible": false
     }
   ],
@@ -348,5 +350,5 @@
   "successful_pairs_ever": 5,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 224
+  "unique_pairs_attempted": 226
 }
