@@ -1,13 +1,11 @@
 {
-  "checked_at": "2026-12-23T21:38:01.299852+00:00",
+  "checked_at": "2026-12-24T01:58:40.442339+00:00",
   "sources": {
     "chicago_building_permits": {
       "status": "SAMPLE_SCHEMA_READ_OK",
       "fields": [
         "id",
         "permit_",
-        "permit_status",
-        "permit_milestone",
         "permit_type",
         "review_type",
         "application_start_date",
@@ -17,7 +15,6 @@
         "street_direction",
         "street_name",
         "work_description",
-        "residential_unit_change",
         "building_fee_paid",
         "zoning_fee_paid",
         "other_fee_paid",
@@ -44,12 +41,8 @@
         "contact_2_city",
         "contact_2_state",
         "contact_2_zipcode",
-        "contact_3_type",
-        "contact_3_name",
-        "contact_3_city",
-        "contact_3_state",
-        "contact_3_zipcode",
         "reported_cost",
+        "pin_list",
         "community_area",
         "census_tract",
         "ward",
