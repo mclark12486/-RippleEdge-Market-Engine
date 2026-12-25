@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-25T08:58:48.880919+00:00",
+  "checked_at": "2026-12-25T16:33:41.031324+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 10316,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.011729352462194649,
+  "configured_pair_attempt_coverage": 0.01182628925940287,
   "configured_pair_success_coverage": 0.0002423419930205506,
   "configured_pairs": 20632,
-  "cursor": 1368,
+  "cursor": 1380,
   "failed_or_skipped_pairs_to_retry": [
-    "ARCIW|chicago_building_permits",
-    "ARCIW|nyc_dob_permits",
-    "ARCL|chicago_building_permits",
-    "ARCL|nyc_dob_permits",
-    "ARCLR|chicago_building_permits",
-    "ARCLR|nyc_dob_permits",
-    "ARCLU|chicago_building_permits",
-    "ARCLU|nyc_dob_permits",
-    "ARCLW|chicago_building_permits",
-    "ARCLW|nyc_dob_permits",
-    "ARCO|chicago_building_permits",
-    "ARCO|nyc_dob_permits"
+    "ARCT|chicago_building_permits",
+    "ARCT|nyc_dob_permits",
+    "ARCXF|chicago_building_permits",
+    "ARCXF|nyc_dob_permits",
+    "ARDC|chicago_building_permits",
+    "ARDC|nyc_dob_permits",
+    "ARDT|chicago_building_permits",
+    "ARDT|nyc_dob_permits",
+    "ARDX|chicago_building_permits",
+    "ARDX|nyc_dob_permits",
+    "ARE|chicago_building_permits",
+    "ARE|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -263,6 +263,8 @@
     "ARBE|nyc_dob_permits": "2026-12-25T01:50:44.789074+00:00",
     "ARCIW|chicago_building_permits": "2026-12-25T08:58:48.880919+00:00",
     "ARCIW|nyc_dob_permits": "2026-12-25T08:58:48.880919+00:00",
+    "ARCT|chicago_building_permits": "2026-12-25T16:33:41.031324+00:00",
+    "ARCT|nyc_dob_permits": "2026-12-25T16:33:41.031324+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -278,7 +280,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "Archimedes Tech SPAC Partners III Co.",
+      "company": "Arcturus Therapeutics Holdings Inc.",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -286,11 +288,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ARCIW",
+      "symbol": "ARCT",
       "trade_eligible": false
     },
     {
-      "company": "Archimedes Tech SPAC Partners III Co.",
+      "company": "Arcturus Therapeutics Holdings Inc.",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -298,67 +300,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ARCIW",
+      "symbol": "ARCT",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ARCL",
+      "symbol": "ARCXF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ARCL",
+      "symbol": "ARCXF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ARCLR",
+      "symbol": "ARDC",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ARCLR",
+      "symbol": "ARDC",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ARCLU",
+      "symbol": "ARDT",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ARCLU",
+      "symbol": "ARDT",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ARCLW",
+      "symbol": "ARDX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ARCLW",
+      "symbol": "ARDX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ARCO",
+      "symbol": "ARE",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ARCO",
+      "symbol": "ARE",
       "trade_eligible": false
     }
   ],
@@ -366,5 +368,5 @@
   "successful_pairs_ever": 5,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 242
+  "unique_pairs_attempted": 244
 }
