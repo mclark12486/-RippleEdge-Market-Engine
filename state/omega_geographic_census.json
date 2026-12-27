@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-27T10:13:25.131614+00:00",
+  "checked_at": "2026-12-27T17:07:19.142820+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 10316,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.01260178363706863,
+  "configured_pair_attempt_coverage": 0.01269872043427685,
   "configured_pair_success_coverage": 0.0002423419930205506,
   "configured_pairs": 20632,
-  "cursor": 1476,
+  "cursor": 1488,
   "failed_or_skipped_pairs_to_retry": [
-    "ARXS|chicago_building_permits",
-    "ARXS|nyc_dob_permits",
-    "ARZTF|chicago_building_permits",
-    "ARZTF|nyc_dob_permits",
-    "AS|chicago_building_permits",
-    "AS|nyc_dob_permits",
-    "ASA|chicago_building_permits",
-    "ASA|nyc_dob_permits",
-    "ASAIY|chicago_building_permits",
-    "ASAIY|nyc_dob_permits",
-    "ASAN|chicago_building_permits",
-    "ASAN|nyc_dob_permits"
+    "ASB|chicago_building_permits",
+    "ASB|nyc_dob_permits",
+    "ASB-PE|chicago_building_permits",
+    "ASB-PE|nyc_dob_permits",
+    "ASB-PF|chicago_building_permits",
+    "ASB-PF|nyc_dob_permits",
+    "ASBA|chicago_building_permits",
+    "ASBA|nyc_dob_permits",
+    "ASBP|chicago_building_permits",
+    "ASBP|nyc_dob_permits",
+    "ASBPW|chicago_building_permits",
+    "ASBPW|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -281,6 +281,8 @@
     "ARTV|nyc_dob_permits": "2026-12-27T02:53:25.350844+00:00",
     "ARXS|chicago_building_permits": "2026-12-27T10:13:25.131614+00:00",
     "ARXS|nyc_dob_permits": "2026-12-27T10:13:25.131614+00:00",
+    "ASB|chicago_building_permits": "2026-12-27T17:07:19.142820+00:00",
+    "ASB|nyc_dob_permits": "2026-12-27T17:07:19.142820+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -296,7 +298,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "Arxis, Inc.",
+      "company": "ASSOCIATED BANC-CORP",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -304,11 +306,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ARXS",
+      "symbol": "ASB",
       "trade_eligible": false
     },
     {
-      "company": "Arxis, Inc.",
+      "company": "ASSOCIATED BANC-CORP",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -316,67 +318,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ARXS",
+      "symbol": "ASB",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ARZTF",
+      "symbol": "ASB-PE",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ARZTF",
+      "symbol": "ASB-PE",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AS",
+      "symbol": "ASB-PF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AS",
+      "symbol": "ASB-PF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASA",
+      "symbol": "ASBA",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASA",
+      "symbol": "ASBA",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASAIY",
+      "symbol": "ASBP",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASAIY",
+      "symbol": "ASBP",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASAN",
+      "symbol": "ASBPW",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASAN",
+      "symbol": "ASBPW",
       "trade_eligible": false
     }
   ],
@@ -384,5 +386,5 @@
   "successful_pairs_ever": 5,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 260
+  "unique_pairs_attempted": 262
 }
