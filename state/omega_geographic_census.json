@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-28T09:46:25.190035+00:00",
+  "checked_at": "2026-12-28T20:48:54.552189+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 10316,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.012989530825901513,
+  "configured_pair_attempt_coverage": 0.013086467623109733,
   "configured_pair_success_coverage": 0.0002423419930205506,
   "configured_pairs": 20632,
-  "cursor": 1524,
+  "cursor": 1536,
   "failed_or_skipped_pairs_to_retry": [
-    "ASIX|chicago_building_permits",
-    "ASIX|nyc_dob_permits",
-    "ASKRY|chicago_building_permits",
-    "ASKRY|nyc_dob_permits",
-    "ASLE|chicago_building_permits",
-    "ASLE|nyc_dob_permits",
-    "ASM|chicago_building_permits",
-    "ASM|nyc_dob_permits",
-    "ASMB|chicago_building_permits",
-    "ASMB|nyc_dob_permits",
-    "ASML|chicago_building_permits",
-    "ASML|nyc_dob_permits"
+    "ASMLF|chicago_building_permits",
+    "ASMLF|nyc_dob_permits",
+    "ASND|chicago_building_permits",
+    "ASND|nyc_dob_permits",
+    "ASNS|chicago_building_permits",
+    "ASNS|nyc_dob_permits",
+    "ASO|chicago_building_permits",
+    "ASO|nyc_dob_permits",
+    "ASPCF|chicago_building_permits",
+    "ASPCF|nyc_dob_permits",
+    "ASPE|chicago_building_permits",
+    "ASPE|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -289,6 +289,8 @@
     "ASFT|nyc_dob_permits": "2026-12-28T01:42:56.805607+00:00",
     "ASIX|chicago_building_permits": "2026-12-28T09:46:25.190035+00:00",
     "ASIX|nyc_dob_permits": "2026-12-28T09:46:25.190035+00:00",
+    "ASMLF|chicago_building_permits": "2026-12-28T20:48:54.552189+00:00",
+    "ASMLF|nyc_dob_permits": "2026-12-28T20:48:54.552189+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -304,7 +306,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "AdvanSix Inc.",
+      "company": "ASML HOLDING NV",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -312,11 +314,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ASIX",
+      "symbol": "ASMLF",
       "trade_eligible": false
     },
     {
-      "company": "AdvanSix Inc.",
+      "company": "ASML HOLDING NV",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -324,67 +326,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ASIX",
+      "symbol": "ASMLF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASKRY",
+      "symbol": "ASND",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASKRY",
+      "symbol": "ASND",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASLE",
+      "symbol": "ASNS",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASLE",
+      "symbol": "ASNS",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASM",
+      "symbol": "ASO",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASM",
+      "symbol": "ASO",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASMB",
+      "symbol": "ASPCF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASMB",
+      "symbol": "ASPCF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASML",
+      "symbol": "ASPE",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASML",
+      "symbol": "ASPE",
       "trade_eligible": false
     }
   ],
@@ -392,5 +394,5 @@
   "successful_pairs_ever": 5,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 268
+  "unique_pairs_attempted": 270
 }
