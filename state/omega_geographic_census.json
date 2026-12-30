@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-29T20:29:12.515653+00:00",
+  "checked_at": "2026-12-30T01:38:15.103053+00:00",
   "company_relationships_verified": 0,
-  "configured_companies": 10300,
+  "configured_companies": 10303,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.013398058252427184,
-  "configured_pair_success_coverage": 0.00024271844660194174,
-  "configured_pairs": 20600,
-  "cursor": 1572,
+  "configured_pair_attempt_coverage": 0.013491216150635737,
+  "configured_pair_success_coverage": 0.00024264777249344852,
+  "configured_pairs": 20606,
+  "cursor": 1584,
   "failed_or_skipped_pairs_to_retry": [
-    "ASTH|chicago_building_permits",
-    "ASTH|nyc_dob_permits",
-    "ASTI|chicago_building_permits",
-    "ASTI|nyc_dob_permits",
-    "ASTL|chicago_building_permits",
-    "ASTL|nyc_dob_permits",
-    "ASTS|chicago_building_permits",
-    "ASTS|nyc_dob_permits",
-    "ASUR|chicago_building_permits",
-    "ASUR|nyc_dob_permits",
     "ASUUF|chicago_building_permits",
-    "ASUUF|nyc_dob_permits"
+    "ASUUF|nyc_dob_permits",
+    "ASX|chicago_building_permits",
+    "ASX|nyc_dob_permits",
+    "ASYS|chicago_building_permits",
+    "ASYS|nyc_dob_permits",
+    "ATALF|chicago_building_permits",
+    "ATALF|nyc_dob_permits",
+    "ATAT|chicago_building_permits",
+    "ATAT|nyc_dob_permits",
+    "ATAYY|chicago_building_permits",
+    "ATAYY|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -297,6 +297,8 @@
     "ASRMF|nyc_dob_permits": "2026-12-29T12:29:01.359363+00:00",
     "ASTH|chicago_building_permits": "2026-12-29T20:29:12.515653+00:00",
     "ASTH|nyc_dob_permits": "2026-12-29T20:29:12.515653+00:00",
+    "ASUUF|chicago_building_permits": "2026-12-30T01:38:15.103053+00:00",
+    "ASUUF|nyc_dob_permits": "2026-12-30T01:38:15.103053+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -312,7 +314,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "Astrana Health, Inc.",
+      "company": "ASPAC II Acquisition Corp.",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -320,11 +322,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ASTH",
+      "symbol": "ASUUF",
       "trade_eligible": false
     },
     {
-      "company": "Astrana Health, Inc.",
+      "company": "ASPAC II Acquisition Corp.",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -332,67 +334,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ASTH",
-      "trade_eligible": false
-    },
-    {
-      "jurisdiction": "chicago_building_permits",
-      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASTI",
-      "trade_eligible": false
-    },
-    {
-      "jurisdiction": "nyc_dob_permits",
-      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASTI",
-      "trade_eligible": false
-    },
-    {
-      "jurisdiction": "chicago_building_permits",
-      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASTL",
-      "trade_eligible": false
-    },
-    {
-      "jurisdiction": "nyc_dob_permits",
-      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASTL",
-      "trade_eligible": false
-    },
-    {
-      "jurisdiction": "chicago_building_permits",
-      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASTS",
-      "trade_eligible": false
-    },
-    {
-      "jurisdiction": "nyc_dob_permits",
-      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASTS",
-      "trade_eligible": false
-    },
-    {
-      "jurisdiction": "chicago_building_permits",
-      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASUR",
-      "trade_eligible": false
-    },
-    {
-      "jurisdiction": "nyc_dob_permits",
-      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASUR",
-      "trade_eligible": false
-    },
-    {
-      "jurisdiction": "chicago_building_permits",
-      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
       "symbol": "ASUUF",
       "trade_eligible": false
     },
     {
+      "jurisdiction": "chicago_building_permits",
+      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
+      "symbol": "ASX",
+      "trade_eligible": false
+    },
+    {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ASUUF",
+      "symbol": "ASX",
+      "trade_eligible": false
+    },
+    {
+      "jurisdiction": "chicago_building_permits",
+      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
+      "symbol": "ASYS",
+      "trade_eligible": false
+    },
+    {
+      "jurisdiction": "nyc_dob_permits",
+      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
+      "symbol": "ASYS",
+      "trade_eligible": false
+    },
+    {
+      "jurisdiction": "chicago_building_permits",
+      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
+      "symbol": "ATALF",
+      "trade_eligible": false
+    },
+    {
+      "jurisdiction": "nyc_dob_permits",
+      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
+      "symbol": "ATALF",
+      "trade_eligible": false
+    },
+    {
+      "jurisdiction": "chicago_building_permits",
+      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
+      "symbol": "ATAT",
+      "trade_eligible": false
+    },
+    {
+      "jurisdiction": "nyc_dob_permits",
+      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
+      "symbol": "ATAT",
+      "trade_eligible": false
+    },
+    {
+      "jurisdiction": "chicago_building_permits",
+      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
+      "symbol": "ATAYY",
+      "trade_eligible": false
+    },
+    {
+      "jurisdiction": "nyc_dob_permits",
+      "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
+      "symbol": "ATAYY",
       "trade_eligible": false
     }
   ],
@@ -400,5 +402,5 @@
   "successful_pairs_ever": 5,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 276
+  "unique_pairs_attempted": 278
 }
