@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-30T22:29:57.532732+00:00",
+  "checked_at": "2026-12-31T03:05:37.055070+00:00",
   "company_relationships_verified": 0,
-  "configured_companies": 10303,
+  "configured_companies": 10314,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.013782393477627875,
-  "configured_pair_success_coverage": 0.00024264777249344852,
-  "configured_pairs": 20606,
-  "cursor": 1620,
+  "configured_pair_attempt_coverage": 0.01386464999030444,
+  "configured_pair_success_coverage": 0.00024238898584448323,
+  "configured_pairs": 20628,
+  "cursor": 1632,
   "failed_or_skipped_pairs_to_retry": [
-    "ATH-PA|chicago_building_permits",
-    "ATH-PA|nyc_dob_permits",
-    "ATH-PB|chicago_building_permits",
-    "ATH-PB|nyc_dob_permits",
-    "ATH-PD|chicago_building_permits",
-    "ATH-PD|nyc_dob_permits",
-    "ATH-PE|chicago_building_permits",
-    "ATH-PE|nyc_dob_permits",
-    "ATHE|chicago_building_permits",
-    "ATHE|nyc_dob_permits",
-    "ATHM|chicago_building_permits",
-    "ATHM|nyc_dob_permits"
+    "ATHR|chicago_building_permits",
+    "ATHR|nyc_dob_permits",
+    "ATHS|chicago_building_permits",
+    "ATHS|nyc_dob_permits",
+    "ATI|chicago_building_permits",
+    "ATI|nyc_dob_permits",
+    "ATLC|chicago_building_permits",
+    "ATLC|nyc_dob_permits",
+    "ATLCP|chicago_building_permits",
+    "ATLCP|nyc_dob_permits",
+    "ATLCZ|chicago_building_permits",
+    "ATLCZ|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -305,6 +305,8 @@
     "ATEC|nyc_dob_permits": "2026-12-30T16:36:50.536555+00:00",
     "ATH-PA|chicago_building_permits": "2026-12-30T22:29:57.532732+00:00",
     "ATH-PA|nyc_dob_permits": "2026-12-30T22:29:57.532732+00:00",
+    "ATHR|chicago_building_permits": "2026-12-31T03:05:37.055070+00:00",
+    "ATHR|nyc_dob_permits": "2026-12-31T03:05:37.055070+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -320,7 +322,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "Athene Holding Ltd.",
+      "company": "Aether Holdings, Inc.",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -328,11 +330,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ATH-PA",
+      "symbol": "ATHR",
       "trade_eligible": false
     },
     {
-      "company": "Athene Holding Ltd.",
+      "company": "Aether Holdings, Inc.",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -340,67 +342,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ATH-PA",
+      "symbol": "ATHR",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATH-PB",
+      "symbol": "ATHS",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATH-PB",
+      "symbol": "ATHS",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATH-PD",
+      "symbol": "ATI",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATH-PD",
+      "symbol": "ATI",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATH-PE",
+      "symbol": "ATLC",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATH-PE",
+      "symbol": "ATLC",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATHE",
+      "symbol": "ATLCP",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATHE",
+      "symbol": "ATLCP",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATHM",
+      "symbol": "ATLCZ",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATHM",
+      "symbol": "ATLCZ",
       "trade_eligible": false
     }
   ],
@@ -408,5 +410,5 @@
   "successful_pairs_ever": 5,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 284
+  "unique_pairs_attempted": 286
 }
