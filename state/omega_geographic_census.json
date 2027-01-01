@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2026-12-31T18:42:33.428691+00:00",
+  "checked_at": "2027-01-01T00:30:22.826020+00:00",
   "company_relationships_verified": 0,
-  "configured_companies": 10314,
+  "configured_companies": 9389,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.014058561178980028,
-  "configured_pair_success_coverage": 0.00024238898584448323,
-  "configured_pairs": 20628,
-  "cursor": 1656,
+  "configured_pair_attempt_coverage": 0.01555011183299606,
+  "configured_pair_success_coverage": 0.0002662690382362339,
+  "configured_pairs": 18778,
+  "cursor": 1668,
   "failed_or_skipped_pairs_to_retry": [
-    "ATLX|chicago_building_permits",
-    "ATLX|nyc_dob_permits",
-    "ATMH|chicago_building_permits",
-    "ATMH|nyc_dob_permits",
-    "ATMP|chicago_building_permits",
-    "ATMP|nyc_dob_permits",
-    "ATMU|chicago_building_permits",
-    "ATMU|nyc_dob_permits",
-    "ATNI|chicago_building_permits",
-    "ATNI|nyc_dob_permits",
-    "ATNM|chicago_building_permits",
-    "ATNM|nyc_dob_permits"
+    "AWHL|chicago_building_permits",
+    "AWHL|nyc_dob_permits",
+    "AWI|chicago_building_permits",
+    "AWI|nyc_dob_permits",
+    "AWK|chicago_building_permits",
+    "AWK|nyc_dob_permits",
+    "AWLIF|chicago_building_permits",
+    "AWLIF|nyc_dob_permits",
+    "AWLRF|chicago_building_permits",
+    "AWLRF|nyc_dob_permits",
+    "AWP|chicago_building_permits",
+    "AWP|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -311,6 +311,8 @@
     "ATLMY|nyc_dob_permits": "2026-12-31T10:48:33.110806+00:00",
     "ATLX|chicago_building_permits": "2026-12-31T18:42:33.428691+00:00",
     "ATLX|nyc_dob_permits": "2026-12-31T18:42:33.428691+00:00",
+    "AWHL|chicago_building_permits": "2027-01-01T00:30:22.826020+00:00",
+    "AWHL|nyc_dob_permits": "2027-01-01T00:30:22.826020+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -326,7 +328,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "Atlas Lithium Corp",
+      "company": "Aspira Women's Health Inc.",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -334,11 +336,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ATLX",
+      "symbol": "AWHL",
       "trade_eligible": false
     },
     {
-      "company": "Atlas Lithium Corp",
+      "company": "Aspira Women's Health Inc.",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -346,67 +348,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "ATLX",
+      "symbol": "AWHL",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATMH",
+      "symbol": "AWI",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATMH",
+      "symbol": "AWI",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATMP",
+      "symbol": "AWK",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATMP",
+      "symbol": "AWK",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATMU",
+      "symbol": "AWLIF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATMU",
+      "symbol": "AWLIF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATNI",
+      "symbol": "AWLRF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATNI",
+      "symbol": "AWLRF",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATNM",
+      "symbol": "AWP",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "ATNM",
+      "symbol": "AWP",
       "trade_eligible": false
     }
   ],
@@ -414,5 +416,5 @@
   "successful_pairs_ever": 5,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 290
+  "unique_pairs_attempted": 292
 }
