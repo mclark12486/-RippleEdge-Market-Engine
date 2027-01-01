@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2027-01-01T00:30:22.826020+00:00",
+  "checked_at": "2027-01-01T07:39:44.640492+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 9389,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.01555011183299606,
+  "configured_pair_attempt_coverage": 0.015656619448290554,
   "configured_pair_success_coverage": 0.0002662690382362339,
   "configured_pairs": 18778,
-  "cursor": 1668,
+  "cursor": 1680,
   "failed_or_skipped_pairs_to_retry": [
-    "AWHL|chicago_building_permits",
-    "AWHL|nyc_dob_permits",
-    "AWI|chicago_building_permits",
-    "AWI|nyc_dob_permits",
-    "AWK|chicago_building_permits",
-    "AWK|nyc_dob_permits",
-    "AWLIF|chicago_building_permits",
-    "AWLIF|nyc_dob_permits",
-    "AWLRF|chicago_building_permits",
-    "AWLRF|nyc_dob_permits",
-    "AWP|chicago_building_permits",
-    "AWP|nyc_dob_permits"
+    "AWR|chicago_building_permits",
+    "AWR|nyc_dob_permits",
+    "AWRE|chicago_building_permits",
+    "AWRE|nyc_dob_permits",
+    "AWX|chicago_building_permits",
+    "AWX|nyc_dob_permits",
+    "AX|chicago_building_permits",
+    "AX|nyc_dob_permits",
+    "AXG|chicago_building_permits",
+    "AXG|nyc_dob_permits",
+    "AXGN|chicago_building_permits",
+    "AXGN|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -313,6 +313,8 @@
     "ATLX|nyc_dob_permits": "2026-12-31T18:42:33.428691+00:00",
     "AWHL|chicago_building_permits": "2027-01-01T00:30:22.826020+00:00",
     "AWHL|nyc_dob_permits": "2027-01-01T00:30:22.826020+00:00",
+    "AWR|chicago_building_permits": "2027-01-01T07:39:44.640492+00:00",
+    "AWR|nyc_dob_permits": "2027-01-01T07:39:44.640492+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -328,7 +330,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "Aspira Women's Health Inc.",
+      "company": "AMERICAN STATES WATER CO",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -336,11 +338,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AWHL",
+      "symbol": "AWR",
       "trade_eligible": false
     },
     {
-      "company": "Aspira Women's Health Inc.",
+      "company": "AMERICAN STATES WATER CO",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -348,67 +350,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AWHL",
+      "symbol": "AWR",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AWI",
+      "symbol": "AWRE",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AWI",
+      "symbol": "AWRE",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AWK",
+      "symbol": "AWX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AWK",
+      "symbol": "AWX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AWLIF",
+      "symbol": "AX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AWLIF",
+      "symbol": "AX",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AWLRF",
+      "symbol": "AXG",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AWLRF",
+      "symbol": "AXG",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AWP",
+      "symbol": "AXGN",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AWP",
+      "symbol": "AXGN",
       "trade_eligible": false
     }
   ],
@@ -416,5 +418,5 @@
   "successful_pairs_ever": 5,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 292
+  "unique_pairs_attempted": 294
 }
