@@ -1,10 +1,10 @@
 {
-  "checked_at": "2027-01-01T11:17:15.616701+00:00",
+  "checked_at": "2027-01-01T18:56:34.764046+00:00",
   "sources": {
     "chicago_building_permits": {
-      "provider_rows": 856450,
+      "provider_rows": 856490,
       "ingested_unique_lower_bound": 745,
-      "observed_fraction_lower_bound": 0.00086987,
+      "observed_fraction_lower_bound": 0.00086983,
       "provider_count_verified": true,
       "unique_count_is_exact": false,
       "historical_completeness_verified": false,
