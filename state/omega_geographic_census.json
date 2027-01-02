@@ -1,27 +1,27 @@
 {
   "all_us_jurisdictions_coverage": "NOT_ESTABLISHED",
   "attempted_pairs_this_run": 12,
-  "checked_at": "2027-01-02T02:56:16.047306+00:00",
+  "checked_at": "2027-01-02T10:18:03.030683+00:00",
   "company_relationships_verified": 0,
   "configured_companies": 9389,
   "configured_jurisdictions": 2,
-  "configured_pair_attempt_coverage": 0.015976142294174035,
+  "configured_pair_attempt_coverage": 0.016082649909468526,
   "configured_pair_success_coverage": 0.0002662690382362339,
   "configured_pairs": 18778,
-  "cursor": 1716,
+  "cursor": 1728,
   "failed_or_skipped_pairs_to_retry": [
-    "AXREF|chicago_building_permits",
-    "AXREF|nyc_dob_permits",
-    "AXS|chicago_building_permits",
-    "AXS|nyc_dob_permits",
-    "AXS-PE|chicago_building_permits",
-    "AXS-PE|nyc_dob_permits",
-    "AXSM|chicago_building_permits",
-    "AXSM|nyc_dob_permits",
-    "AXTA|chicago_building_permits",
-    "AXTA|nyc_dob_permits",
-    "AXTI|chicago_building_permits",
-    "AXTI|nyc_dob_permits"
+    "AYA|chicago_building_permits",
+    "AYA|nyc_dob_permits",
+    "AYI|chicago_building_permits",
+    "AYI|nyc_dob_permits",
+    "AZ|chicago_building_permits",
+    "AZ|nyc_dob_permits",
+    "AZBLY|chicago_building_permits",
+    "AZBLY|nyc_dob_permits",
+    "AZI|chicago_building_permits",
+    "AZI|nyc_dob_permits",
+    "AZIO|chicago_building_permits",
+    "AZIO|nyc_dob_permits"
   ],
   "failed_queries_this_run": 2,
   "last_attempt_by_pair": {
@@ -321,6 +321,8 @@
     "AXM|nyc_dob_permits": "2027-01-01T22:15:06.406710+00:00",
     "AXREF|chicago_building_permits": "2027-01-02T02:56:16.047306+00:00",
     "AXREF|nyc_dob_permits": "2027-01-02T02:56:16.047306+00:00",
+    "AYA|chicago_building_permits": "2027-01-02T10:18:03.030683+00:00",
+    "AYA|nyc_dob_permits": "2027-01-02T10:18:03.030683+00:00",
     "LLY|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
     "LLY|nyc_dob_permits": "2026-11-15T16:28:31.162398+00:00",
     "PFE|chicago_building_permits": "2026-11-15T16:28:31.162398+00:00",
@@ -336,7 +338,7 @@
   "marketwide_coverage": "NOT_ESTABLISHED",
   "results": [
     {
-      "company": "AMARC RESOURCES LTD",
+      "company": "Aya Gold & Silver Inc.",
       "jurisdiction": "chicago_building_permits",
       "records": [],
       "source": {
@@ -344,11 +346,11 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AXREF",
+      "symbol": "AYA",
       "trade_eligible": false
     },
     {
-      "company": "AMARC RESOURCES LTD",
+      "company": "Aya Gold & Silver Inc.",
       "jurisdiction": "nyc_dob_permits",
       "records": [],
       "source": {
@@ -356,67 +358,67 @@
         "status": "BLOCKED"
       },
       "status": "BLOCKED",
-      "symbol": "AXREF",
+      "symbol": "AYA",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AXS",
+      "symbol": "AYI",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AXS",
+      "symbol": "AYI",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AXS-PE",
+      "symbol": "AZ",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AXS-PE",
+      "symbol": "AZ",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AXSM",
+      "symbol": "AZBLY",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AXSM",
+      "symbol": "AZBLY",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AXTA",
+      "symbol": "AZI",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AXTA",
+      "symbol": "AZI",
       "trade_eligible": false
     },
     {
       "jurisdiction": "chicago_building_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AXTI",
+      "symbol": "AZIO",
       "trade_eligible": false
     },
     {
       "jurisdiction": "nyc_dob_permits",
       "status": "SKIPPED_SOURCE_CIRCUIT_OPEN",
-      "symbol": "AXTI",
+      "symbol": "AZIO",
       "trade_eligible": false
     }
   ],
@@ -424,5 +426,5 @@
   "successful_pairs_ever": 5,
   "successful_queries_this_run": 0,
   "trade_eligible": false,
-  "unique_pairs_attempted": 300
+  "unique_pairs_attempted": 302
 }
