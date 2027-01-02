@@ -1,0 +1,44 @@
+{
+  "run_id": "20270102T082004501569Z",
+  "parent_run_id": "20270102T012602366920Z",
+  "prior_evidence_rows": 188,
+  "evidence_rows_after": 188,
+  "started": "2027-01-02T08:20:04.501552+00:00",
+  "ended": "2027-01-02T08:20:05.967117+00:00",
+  "execution": "GitHub Actions shadow",
+  "census": 13273,
+  "queued_total": 13332,
+  "attempted": 3,
+  "primary_verified": 0,
+  "failed": 3,
+  "deferred": 13270,
+  "states": {
+    "PARTIAL": 188,
+    "QUEUED": 13144
+  },
+  "source_mapping": "https://www.sec.gov/files/company_tickers.json",
+  "mapping_count": 9390,
+  "errors": [
+    {
+      "symbol": "ACV",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001636289.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "symbol": "AEF",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000846676.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "symbol": "AFB",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001162027.json",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "valuation_completed": 0,
+  "forecast_scored": 0,
+  "status": "PARTIAL_RESEARCH_ONLY",
+  "warning": "SEC XBRL tag presence is not a forensic audit or catalyst scan",
+  "sqlite_integrity": "ok",
+  "db_sha256": "4ca58af5d11425f19a59e29ece7f264b114dfc075cffd0a403938d779edcfcf0"
+}
