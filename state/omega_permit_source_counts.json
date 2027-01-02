@@ -1,9 +1,9 @@
 {
-  "checked_at": "2027-01-02T07:48:27.994753+00:00",
+  "checked_at": "2027-01-02T15:25:39.779113+00:00",
   "sources": {
     "chicago_building_permits": {
       "status": "COUNT_OK",
-      "reported_rows": 856490,
+      "reported_rows": 856497,
       "snapshot_consistent": false,
       "historical_completeness_verified": false
     },
